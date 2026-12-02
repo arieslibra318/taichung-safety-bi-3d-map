@@ -1,5 +1,7 @@
 # TAICHUNG SAFETY BI｜臺中 29 行政區生活安全與品質 3D 六角浮島地圖
 
+> **線上互動展示（Live Demo）**：👉 [https://arieslibra318.github.io/taichung-safety-bi-3d-map/](https://arieslibra318.github.io/taichung-safety-bi-3d-map/)
+
 依據 `hex-island-3d-map` Skill，以 **純 Three.js r160 + CSS2DRenderer** 打造、結合臺中市政府資料開放平臺 **8 筆跨局處實測開放資料（共 46,767 筆紀錄）** 的互動式商業智慧（BI）3D 六角浮島地圖。
 
 ---
