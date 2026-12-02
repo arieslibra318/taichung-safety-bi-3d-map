@@ -1,0 +1,1293 @@
+{
+  "generated_at": "2026-12-02T02:20:05.006557+00:00",
+  "datasets": {
+    "aed": {
+      "name": "臺中市AED救助設置地點位置資訊",
+      "rid": "758ca407-49ec-4bdd-b71e-5678cf4ff45b"
+    },
+    "hospitals": {
+      "name": "臺中市急救責任醫院",
+      "rid": "d254ce32-ef55-464b-92f4-9d0f9f8c14a1"
+    },
+    "air": {
+      "name": "臺中市空氣品質微型感測資料",
+      "rid": "5a16b622-95ca-4e80-9d9f-e62a42962f4e"
+    },
+    "shelters": {
+      "name": "臺中市113年防空疏散避難設施位置",
+      "rid": "662dbb8c-a6f8-480b-8f8d-2822363988de"
+    },
+    "hydrants": {
+      "name": "臺中市消防栓水源位置資料",
+      "rid": "5956bfc1-f99e-4558-b84b-c0f1b943164c"
+    },
+    "accidents": {
+      "name": "臺中市政府警察局115年09月份交通事故資料",
+      "rid": "b4dcb7e3-a539-4fcc-bcd8-bea0b7f6aaf5"
+    },
+    "disaster_parks": {
+      "name": "臺中市防災公園地圖",
+      "rid": "67d7a6e1-c672-4e5c-8d34-6a702ae7143f"
+    },
+    "evac_maps": {
+      "name": "臺中市各區各里簡易疏散避難地圖",
+      "rid": "8f6a4140-ba48-47c2-b8b5-d773f8161c53"
+    }
+  },
+  "totals": {
+    "aed": 1539,
+    "hospitals": 23,
+    "air_stations": 1165,
+    "shelters": 10346,
+    "shelter_capacity": 6456746,
+    "hydrants": 20763,
+    "accidents": 12268,
+    "disaster_parks": 40,
+    "evac_maps": 623
+  },
+  "districts": [
+    {
+      "district": "中區",
+      "aed_count": 29,
+      "aed_samples": [
+        "日新戲院",
+        "臺中市立圖書館中區分館",
+        "富信大飯店股份有限公司台中分公司",
+        "Curves女性專用30分鐘環狀運動台中三民店"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 0,
+      "hospitals": [
+        {
+          "name": "澄清綜合醫院",
+          "level": "中度級"
+        }
+      ],
+      "air_stations": 9,
+      "avg_pm25": 32.2,
+      "avg_temp": 26.7,
+      "avg_hum": 74.2,
+      "shelter_count": 390,
+      "shelter_capacity": 115677,
+      "shelter_samples": [
+        "臺中市中區大誠里12鄰成功路315號",
+        "臺中市中區大誠里15鄰臺灣大道一段502號",
+        "臺中市中區大誠里15鄰臺灣大道一段516號"
+      ],
+      "hydrant_count": 277,
+      "accident_count": 133,
+      "accident_deaths": 0,
+      "accident_injuries": 91,
+      "accident_night_count": 36,
+      "accident_night_ratio": 27.1,
+      "top_accident_cause": "84",
+      "disaster_park_count": 0,
+      "disaster_park_capacity": 0,
+      "disaster_park_names": [],
+      "evac_map_villages": 8,
+      "safety_score": 65.1,
+      "grade": "B"
+    },
+    {
+      "district": "東區",
+      "aed_count": 38,
+      "aed_samples": [
+        "臺中市東區力行國民小學",
+        "臺中市東區樂業國民小學",
+        "臺中市東區大智國民小學",
+        "台中新時代威秀影城"
+      ],
+      "hospital_count": 0,
+      "heavy_hospital_count": 0,
+      "hospitals": [],
+      "air_stations": 19,
+      "avg_pm25": 34.0,
+      "avg_temp": 27.6,
+      "avg_hum": 83.5,
+      "shelter_count": 249,
+      "shelter_capacity": 168134,
+      "shelter_samples": [
+        "臺中市東區東信里旱溪東路一段9號",
+        "臺中市東區樂成里育英路30號",
+        "臺中市東區東門里東光園路50號"
+      ],
+      "hydrant_count": 537,
+      "accident_count": 504,
+      "accident_deaths": 2,
+      "accident_injuries": 336,
+      "accident_night_count": 142,
+      "accident_night_ratio": 28.2,
+      "top_accident_cause": "84",
+      "disaster_park_count": 2,
+      "disaster_park_capacity": 25117,
+      "disaster_park_names": [
+        "樂成公園",
+        "東峰公園"
+      ],
+      "evac_map_villages": 17,
+      "safety_score": 65.1,
+      "grade": "B"
+    },
+    {
+      "district": "南區",
+      "aed_count": 65,
+      "aed_samples": [
+        "臺中市南區樹義國小",
+        "臺中市南區信義國民小學",
+        "台中市明德中學",
+        "中山醫學大學"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 1,
+      "hospitals": [
+        {
+          "name": "中山醫學大學附設醫院",
+          "level": "重度級"
+        }
+      ],
+      "air_stations": 17,
+      "avg_pm25": 35.9,
+      "avg_temp": 27.6,
+      "avg_hum": 83.0,
+      "shelter_count": 457,
+      "shelter_capacity": 302277,
+      "shelter_samples": [
+        "臺中市南區南和里工學路82巷16號",
+        "臺中市南區福興里美村路二段247號",
+        "臺中市南區福興里福東街1號"
+      ],
+      "hydrant_count": 507,
+      "accident_count": 497,
+      "accident_deaths": 0,
+      "accident_injuries": 327,
+      "accident_night_count": 143,
+      "accident_night_ratio": 28.8,
+      "top_accident_cause": "84",
+      "disaster_park_count": 2,
+      "disaster_park_capacity": 29250,
+      "disaster_park_names": [
+        "健康公園",
+        "半平厝公園"
+      ],
+      "evac_map_villages": 22,
+      "safety_score": 74.4,
+      "grade": "A"
+    },
+    {
+      "district": "西區",
+      "aed_count": 76,
+      "aed_samples": [
+        "臺中市大墩文化中心",
+        "臺中市中興地政事務所",
+        "國立臺中教育大學",
+        "金典綠園道商場"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 0,
+      "hospitals": [
+        {
+          "name": "衛生福利部臺中醫院",
+          "level": "中度級"
+        }
+      ],
+      "air_stations": 13,
+      "avg_pm25": 31.5,
+      "avg_temp": 26.1,
+      "avg_hum": 73.7,
+      "shelter_count": 1075,
+      "shelter_capacity": 446025,
+      "shelter_samples": [
+        "臺中市西區三民里01鄰三民路一段194號",
+        "臺中市西區三民里02鄰三民路一段178號",
+        "臺中市西區三民里02鄰四維街38號"
+      ],
+      "hydrant_count": 370,
+      "accident_count": 628,
+      "accident_deaths": 0,
+      "accident_injuries": 345,
+      "accident_night_count": 177,
+      "accident_night_ratio": 28.2,
+      "top_accident_cause": "84",
+      "disaster_park_count": 2,
+      "disaster_park_capacity": 10959,
+      "disaster_park_names": [
+        "萬壽公園",
+        "東興公園"
+      ],
+      "evac_map_villages": 25,
+      "safety_score": 74.1,
+      "grade": "A"
+    },
+    {
+      "district": "北區",
+      "aed_count": 82,
+      "aed_samples": [
+        "臺中市政府地方稅務局(民權分局)",
+        "臺中市北區區公所",
+        "中國醫藥大學",
+        "臺中市立立人國民中學"
+      ],
+      "hospital_count": 2,
+      "heavy_hospital_count": 1,
+      "hospitals": [
+        {
+          "name": "中國醫藥大學附設醫院",
+          "level": "重度級"
+        },
+        {
+          "name": "國軍臺中總醫院中清分院附設民眾診療服務處",
+          "level": "一般級"
+        }
+      ],
+      "air_stations": 24,
+      "avg_pm25": 26.2,
+      "avg_temp": 26.4,
+      "avg_hum": 87.4,
+      "shelter_count": 834,
+      "shelter_capacity": 599156,
+      "shelter_samples": [
+        "臺中市北區中達里育德路185號",
+        "臺中市北區五常里學士路6號",
+        "臺中市北區五常里學士路2號"
+      ],
+      "hydrant_count": 526,
+      "accident_count": 802,
+      "accident_deaths": 0,
+      "accident_injuries": 520,
+      "accident_night_count": 232,
+      "accident_night_ratio": 28.9,
+      "top_accident_cause": "84",
+      "disaster_park_count": 4,
+      "disaster_park_capacity": 55930,
+      "disaster_park_names": [
+        "中正公園",
+        "台中公園",
+        "英才公園",
+        "英國公園"
+      ],
+      "evac_map_villages": 36,
+      "safety_score": 81.3,
+      "grade": "A"
+    },
+    {
+      "district": "北屯區",
+      "aed_count": 115,
+      "aed_samples": [
+        "臺中市立圖書館興安分館",
+        "臺中市北屯區僑孝國民小學",
+        "台中市私立慎齋國小",
+        "臺中市政府地方稅務局東山分局"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 0,
+      "hospitals": [
+        {
+          "name": "臺中市立老人復健綜合醫院(委託財團法人中國醫藥大學興建經營)",
+          "level": "一般級"
+        }
+      ],
+      "air_stations": 41,
+      "avg_pm25": 23.5,
+      "avg_temp": 26.4,
+      "avg_hum": 83.1,
+      "shelter_count": 1034,
+      "shelter_capacity": 712264,
+      "shelter_samples": [
+        "臺中市北屯區天津路4段165號",
+        "臺中市北屯區太原路3段139巷1號",
+        "臺中市北屯區國校巷60號"
+      ],
+      "hydrant_count": 2019,
+      "accident_count": 1415,
+      "accident_deaths": 1,
+      "accident_injuries": 754,
+      "accident_night_count": 357,
+      "accident_night_ratio": 25.2,
+      "top_accident_cause": "84",
+      "disaster_park_count": 1,
+      "disaster_park_capacity": 12864,
+      "disaster_park_names": [
+        "舊社公園"
+      ],
+      "evac_map_villages": 42,
+      "safety_score": 84.7,
+      "grade": "S"
+    },
+    {
+      "district": "西屯區",
+      "aed_count": 159,
+      "aed_samples": [
+        "臺中市政府民政局",
+        "臺中市政府臺灣大道市政大樓",
+        "臺中市西屯區公所",
+        "臺中市政府地方稅務局"
+      ],
+      "hospital_count": 2,
+      "heavy_hospital_count": 2,
+      "hospitals": [
+        {
+          "name": "臺中榮民總醫院",
+          "level": "重度級"
+        },
+        {
+          "name": "澄清綜合醫院中港分院",
+          "level": "重度級"
+        }
+      ],
+      "air_stations": 158,
+      "avg_pm25": 27.6,
+      "avg_temp": 27.2,
+      "avg_hum": 72.8,
+      "shelter_count": 1620,
+      "shelter_capacity": 1360918,
+      "shelter_samples": [
+        "臺中市西屯區協和里工業區38路117巷15號",
+        "臺中市西屯區協和里工業區23路14號",
+        "臺中市西屯區至善里青海路二段351號"
+      ],
+      "hydrant_count": 1659,
+      "accident_count": 1569,
+      "accident_deaths": 0,
+      "accident_injuries": 950,
+      "accident_night_count": 403,
+      "accident_night_ratio": 25.7,
+      "top_accident_cause": "84",
+      "disaster_park_count": 1,
+      "disaster_park_capacity": 8872,
+      "disaster_park_names": [
+        "西大墩公園"
+      ],
+      "evac_map_villages": 39,
+      "safety_score": 90.2,
+      "grade": "S"
+    },
+    {
+      "district": "南屯區",
+      "aed_count": 84,
+      "aed_samples": [
+        "臺中市愛心家園",
+        "台中市南屯區鎮平國民小學",
+        "臺中市南屯區大新國民小學",
+        "國立台中特殊教育學校"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 0,
+      "hospitals": [
+        {
+          "name": "林新醫療社團法人林新醫院",
+          "level": "中度級"
+        }
+      ],
+      "air_stations": 53,
+      "avg_pm25": 34.0,
+      "avg_temp": 26.6,
+      "avg_hum": 69.0,
+      "shelter_count": 1013,
+      "shelter_capacity": 799845,
+      "shelter_samples": [
+        "臺中市南屯區南屯里萬和路一段47號",
+        "臺中市南屯區楓樹里黎明路7巷58弄28號",
+        "臺中市南屯區楓樹里黎明路7巷58弄30號"
+      ],
+      "hydrant_count": 1201,
+      "accident_count": 1002,
+      "accident_deaths": 0,
+      "accident_injuries": 513,
+      "accident_night_count": 253,
+      "accident_night_ratio": 25.2,
+      "top_accident_cause": "59",
+      "disaster_park_count": 3,
+      "disaster_park_capacity": 61036,
+      "disaster_park_names": [
+        "文心森林公園",
+        "豐樂公園",
+        "黎新公園"
+      ],
+      "evac_map_villages": 25,
+      "safety_score": 78.2,
+      "grade": "A"
+    },
+    {
+      "district": "太平區",
+      "aed_count": 63,
+      "aed_samples": [
+        "臺中市太平區公所",
+        "臺中市太平區太平國民小學",
+        "臺中市太平區東平國民小學",
+        "台中市私立慈明高級中學"
+      ],
+      "hospital_count": 3,
+      "heavy_hospital_count": 0,
+      "hospitals": [
+        {
+          "name": "國軍臺中總醫院附設民眾診療服務處",
+          "level": "中度級"
+        },
+        {
+          "name": "長安醫院",
+          "level": "中度級"
+        },
+        {
+          "name": "賢德醫院",
+          "level": "一般級"
+        }
+      ],
+      "air_stations": 67,
+      "avg_pm25": 28.4,
+      "avg_temp": 27.2,
+      "avg_hum": 80.1,
+      "shelter_count": 342,
+      "shelter_capacity": 334985,
+      "shelter_samples": [
+        "臺中市太平區大興里?仔坑路26號",
+        "臺中市太平區中平里太平路300號",
+        "臺中市太平區中政里中平路144號"
+      ],
+      "hydrant_count": 1154,
+      "accident_count": 664,
+      "accident_deaths": 0,
+      "accident_injuries": 470,
+      "accident_night_count": 177,
+      "accident_night_ratio": 26.7,
+      "top_accident_cause": "84",
+      "disaster_park_count": 2,
+      "disaster_park_capacity": 27464,
+      "disaster_park_names": [
+        "祥順運動公園",
+        "馬卡龍公園"
+      ],
+      "evac_map_villages": 38,
+      "safety_score": 79.7,
+      "grade": "A"
+    },
+    {
+      "district": "大里區",
+      "aed_count": 73,
+      "aed_samples": [
+        "臺中市大里區大元國民小學",
+        "臺中市大里區永隆國民小學",
+        "臺中市立光正國民中學",
+        "臺中市兒童及青少年福利服務中心"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 0,
+      "hospitals": [
+        {
+          "name": "仁愛醫療財團法人大里仁愛醫院",
+          "level": "中度級"
+        }
+      ],
+      "air_stations": 87,
+      "avg_pm25": 28.1,
+      "avg_temp": 27.2,
+      "avg_hum": 85.1,
+      "shelter_count": 447,
+      "shelter_capacity": 268287,
+      "shelter_samples": [
+        "臺中市大里區東興里8鄰大明路181號",
+        "臺中市大里區國光里5鄰永興路78號",
+        "臺中市大里區國光里5鄰永興路74號"
+      ],
+      "hydrant_count": 1233,
+      "accident_count": 758,
+      "accident_deaths": 1,
+      "accident_injuries": 473,
+      "accident_night_count": 173,
+      "accident_night_ratio": 22.8,
+      "top_accident_cause": "84",
+      "disaster_park_count": 1,
+      "disaster_park_capacity": 19948,
+      "disaster_park_names": [
+        "大里運動公園"
+      ],
+      "evac_map_villages": 27,
+      "safety_score": 77.5,
+      "grade": "A"
+    },
+    {
+      "district": "霧峰區",
+      "aed_count": 49,
+      "aed_samples": [
+        "臺中市霧峰區公所",
+        "朝陽科技大學",
+        "交通部觀光署參山國家風景區管理處",
+        "臺中市霧峰區峰谷國民小學"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 0,
+      "hospitals": [
+        {
+          "name": "亞洲大學附屬醫院",
+          "level": "中度級"
+        }
+      ],
+      "air_stations": 34,
+      "avg_pm25": 22.0,
+      "avg_temp": 27.1,
+      "avg_hum": 64.7,
+      "shelter_count": 89,
+      "shelter_capacity": 68286,
+      "shelter_samples": [
+        "臺中市霧峰區中正里1鄰民生路58號",
+        "臺中市霧峰區中正里10鄰中正路933號",
+        "臺中市霧峰區中正里5鄰民生路46巷2號"
+      ],
+      "hydrant_count": 519,
+      "accident_count": 347,
+      "accident_deaths": 0,
+      "accident_injuries": 240,
+      "accident_night_count": 82,
+      "accident_night_ratio": 23.6,
+      "top_accident_cause": "84",
+      "disaster_park_count": 0,
+      "disaster_park_capacity": 0,
+      "disaster_park_names": [],
+      "evac_map_villages": 20,
+      "safety_score": 72.4,
+      "grade": "A"
+    },
+    {
+      "district": "烏日區",
+      "aed_count": 45,
+      "aed_samples": [
+        "台中市立光德國民中學",
+        "臺中市烏日區溪尾國民小學",
+        "臺中市烏日區烏日國民小學",
+        "臺中市烏日區旭光國小"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 0,
+      "hospitals": [
+        {
+          "name": "林新醫療社團法人烏日林新醫院",
+          "level": "中度級"
+        }
+      ],
+      "air_stations": 28,
+      "avg_pm25": 29.4,
+      "avg_temp": 27.3,
+      "avg_hum": 76.0,
+      "shelter_count": 119,
+      "shelter_capacity": 110231,
+      "shelter_samples": [
+        "臺中市烏日區中山路一段217號",
+        "臺中市烏日區中山路一段229巷28號",
+        "臺中市烏日區中山路一段265巷22號"
+      ],
+      "hydrant_count": 968,
+      "accident_count": 385,
+      "accident_deaths": 0,
+      "accident_injuries": 193,
+      "accident_night_count": 83,
+      "accident_night_ratio": 21.6,
+      "top_accident_cause": "7",
+      "disaster_park_count": 2,
+      "disaster_park_capacity": 8086,
+      "disaster_park_names": [
+        "公兒九公園(朝天公園)",
+        "自治公園"
+      ],
+      "evac_map_villages": 16,
+      "safety_score": 72.0,
+      "grade": "A"
+    },
+    {
+      "district": "豐原區",
+      "aed_count": 67,
+      "aed_samples": [
+        "臺中市政府陽明市政大樓",
+        "臺中市葫蘆墩文化中心",
+        "臺中市政府地方稅務局豐原分局",
+        "臺中市豐原區福陽國民小學"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 0,
+      "hospitals": [
+        {
+          "name": "衛生福利部豐原醫院",
+          "level": "中度級"
+        }
+      ],
+      "air_stations": 42,
+      "avg_pm25": 18.4,
+      "avg_temp": 27.2,
+      "avg_hum": 87.6,
+      "shelter_count": 1035,
+      "shelter_capacity": 190187,
+      "shelter_samples": [
+        "臺中市豐原區葫蘆里市前街88號",
+        "臺中市豐原區東勢里中興路79巷5弄2號",
+        "臺中市豐原區西安里西安街72號"
+      ],
+      "hydrant_count": 1377,
+      "accident_count": 522,
+      "accident_deaths": 0,
+      "accident_injuries": 321,
+      "accident_night_count": 126,
+      "accident_night_ratio": 24.1,
+      "top_accident_cause": "84",
+      "disaster_park_count": 2,
+      "disaster_park_capacity": 60900,
+      "disaster_park_names": [
+        "慈濟公園",
+        "葫蘆墩公園"
+      ],
+      "evac_map_villages": 35,
+      "safety_score": 80.4,
+      "grade": "A"
+    },
+    {
+      "district": "后里區",
+      "aed_count": 42,
+      "aed_samples": [
+        "月眉國際開發股份有限公司麗寶樂園",
+        "臺中市立圖書館后里分館",
+        "福容大飯店麗寶樂園店",
+        "臺中市后里區后里國民小學"
+      ],
+      "hospital_count": 0,
+      "heavy_hospital_count": 0,
+      "hospitals": [],
+      "air_stations": 35,
+      "avg_pm25": 19.5,
+      "avg_temp": 26.1,
+      "avg_hum": 75.9,
+      "shelter_count": 22,
+      "shelter_capacity": 10805,
+      "shelter_samples": [
+        "臺中市后里區眉山里8鄰甲后路952號",
+        "臺中市后里區眉山里3鄰中眉路169號",
+        "臺中市后里區泰安里福美路5之3號"
+      ],
+      "hydrant_count": 441,
+      "accident_count": 156,
+      "accident_deaths": 0,
+      "accident_injuries": 90,
+      "accident_night_count": 37,
+      "accident_night_ratio": 23.7,
+      "top_accident_cause": "84",
+      "disaster_park_count": 0,
+      "disaster_park_capacity": 0,
+      "disaster_park_names": [],
+      "evac_map_villages": 18,
+      "safety_score": 64.9,
+      "grade": "B"
+    },
+    {
+      "district": "石岡區",
+      "aed_count": 15,
+      "aed_samples": [
+        "臺中巿立圖書館石岡分館",
+        "臺中市石岡區公所",
+        "臺中市石岡區土牛國民小學",
+        "臺中市石岡區石岡國民小學"
+      ],
+      "hospital_count": 0,
+      "heavy_hospital_count": 0,
+      "hospitals": [],
+      "air_stations": 10,
+      "avg_pm25": 16.1,
+      "avg_temp": 26.5,
+      "avg_hum": 58.9,
+      "shelter_count": 2,
+      "shelter_capacity": 1553,
+      "shelter_samples": [
+        "臺中市石岡區九房里豐勢路1033號",
+        "臺中市石岡區豐勢路308號"
+      ],
+      "hydrant_count": 99,
+      "accident_count": 30,
+      "accident_deaths": 0,
+      "accident_injuries": 11,
+      "accident_night_count": 7,
+      "accident_night_ratio": 23.3,
+      "top_accident_cause": "84",
+      "disaster_park_count": 1,
+      "disaster_park_capacity": 24750,
+      "disaster_park_names": [
+        "土牛休閒運動公園"
+      ],
+      "evac_map_villages": 10,
+      "safety_score": 57.8,
+      "grade": "C"
+    },
+    {
+      "district": "東勢區",
+      "aed_count": 37,
+      "aed_samples": [
+        "臺中市立東華國民中學",
+        "臺中市東勢區公所",
+        "臺中市政府地方稅務局東勢分局",
+        "臺中市東勢區東勢國民小學"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 0,
+      "hospitals": [
+        {
+          "name": "東勢區農會附設農民醫院",
+          "level": "一般級"
+        }
+      ],
+      "air_stations": 25,
+      "avg_pm25": 13.3,
+      "avg_temp": 26.3,
+      "avg_hum": 80.7,
+      "shelter_count": 34,
+      "shelter_capacity": 20032,
+      "shelter_samples": [
+        "臺中市東勢區北興里豐勢路518號",
+        "臺中市東勢區東安里豐勢路456號",
+        "臺中市東勢區新盛里新盛路342號"
+      ],
+      "hydrant_count": 300,
+      "accident_count": 83,
+      "accident_deaths": 0,
+      "accident_injuries": 49,
+      "accident_night_count": 14,
+      "accident_night_ratio": 16.9,
+      "top_accident_cause": "84",
+      "disaster_park_count": 2,
+      "disaster_park_capacity": 36432,
+      "disaster_park_names": [
+        "鯉魚伯公公園",
+        "大甲溪河濱公園"
+      ],
+      "evac_map_villages": 25,
+      "safety_score": 71.9,
+      "grade": "A"
+    },
+    {
+      "district": "和平區",
+      "aed_count": 61,
+      "aed_samples": [
+        "雪霸國家公園武陵遊憩區",
+        "武陵國家森林遊樂區武陵山莊",
+        "臺中市梨山國中小",
+        "八仙山國家森林遊樂區"
+      ],
+      "hospital_count": 0,
+      "heavy_hospital_count": 0,
+      "hospitals": [],
+      "air_stations": 7,
+      "avg_pm25": 12.2,
+      "avg_temp": 25.8,
+      "avg_hum": 82.8,
+      "shelter_count": 9,
+      "shelter_capacity": 1011,
+      "shelter_samples": [
+        "臺中市和平區天輪里東關路2段91號",
+        "臺中巿和平區平等里武陵路3之1號",
+        "臺中市和平區梨山里民族街52號"
+      ],
+      "hydrant_count": 37,
+      "accident_count": 21,
+      "accident_deaths": 0,
+      "accident_injuries": 9,
+      "accident_night_count": 2,
+      "accident_night_ratio": 9.5,
+      "top_accident_cause": "59",
+      "disaster_park_count": 0,
+      "disaster_park_capacity": 0,
+      "disaster_park_names": [],
+      "evac_map_villages": 8,
+      "safety_score": 58.6,
+      "grade": "B"
+    },
+    {
+      "district": "新社區",
+      "aed_count": 22,
+      "aed_samples": [
+        "台中市新社區大南國民小學",
+        "臺中市新社區新社國民小學",
+        "臺中市新社區東興國民小學",
+        "臺中市新社區中和國民小學"
+      ],
+      "hospital_count": 0,
+      "heavy_hospital_count": 0,
+      "hospitals": [],
+      "air_stations": 15,
+      "avg_pm25": 12.6,
+      "avg_temp": 26.7,
+      "avg_hum": 77.3,
+      "shelter_count": 10,
+      "shelter_capacity": 2880,
+      "shelter_samples": [
+        "臺中市新社區中和里中興街129號",
+        "臺中市新社區新社里中和街四段226號",
+        "臺中市新社區崑山里崑南街崑崙巷5之2號"
+      ],
+      "hydrant_count": 173,
+      "accident_count": 44,
+      "accident_deaths": 0,
+      "accident_injuries": 23,
+      "accident_night_count": 8,
+      "accident_night_ratio": 18.2,
+      "top_accident_cause": "84",
+      "disaster_park_count": 1,
+      "disaster_park_capacity": 14643,
+      "disaster_park_names": [
+        "復盛公園(復盛環保公園)"
+      ],
+      "evac_map_villages": 13,
+      "safety_score": 61.9,
+      "grade": "B"
+    },
+    {
+      "district": "潭子區",
+      "aed_count": 46,
+      "aed_samples": [
+        "臺中市潭子區潭子國民小學",
+        "臺中市立潭子國民中學",
+        "臺中市潭子區東寶國民小學",
+        "常春藤學校財團法人臺中市常春藤高級中學"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 1,
+      "hospitals": [
+        {
+          "name": "佛教慈濟醫療財團法人台中慈濟醫院",
+          "level": "重度級"
+        }
+      ],
+      "air_stations": 52,
+      "avg_pm25": 20.7,
+      "avg_temp": 26.8,
+      "avg_hum": 75.2,
+      "shelter_count": 181,
+      "shelter_capacity": 152298,
+      "shelter_samples": [
+        "臺中市潭子區和平路33巷18號",
+        "臺中市潭子區得福街185號",
+        "臺中市潭子區大新路1之24號"
+      ],
+      "hydrant_count": 846,
+      "accident_count": 367,
+      "accident_deaths": 0,
+      "accident_injuries": 242,
+      "accident_night_count": 84,
+      "accident_night_ratio": 22.9,
+      "top_accident_cause": "84",
+      "disaster_park_count": 2,
+      "disaster_park_capacity": 11418,
+      "disaster_park_names": [
+        "潭陽公園",
+        "潭子區運動公園"
+      ],
+      "evac_map_villages": 16,
+      "safety_score": 77.7,
+      "grade": "A"
+    },
+    {
+      "district": "大雅區",
+      "aed_count": 44,
+      "aed_samples": [
+        "臺中市立大雅國中",
+        "台中市大雅區上楓國小",
+        "臺中市大雅區大明國民小學",
+        "台中市三和國小"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 0,
+      "hospitals": [
+        {
+          "name": "清泉醫院",
+          "level": "一般級"
+        }
+      ],
+      "air_stations": 26,
+      "avg_pm25": 23.7,
+      "avg_temp": 26.2,
+      "avg_hum": 62.0,
+      "shelter_count": 128,
+      "shelter_capacity": 110264,
+      "shelter_samples": [
+        "臺中市大雅區昌平路4段252號",
+        "臺中市大雅區昌平路四段508號",
+        "臺中市大雅區昌平路3段536號"
+      ],
+      "hydrant_count": 778,
+      "accident_count": 370,
+      "accident_deaths": 0,
+      "accident_injuries": 232,
+      "accident_night_count": 93,
+      "accident_night_ratio": 25.1,
+      "top_accident_cause": "84",
+      "disaster_park_count": 1,
+      "disaster_park_capacity": 5835,
+      "disaster_park_names": [
+        "三和公園"
+      ],
+      "evac_map_villages": 15,
+      "safety_score": 73.2,
+      "grade": "A"
+    },
+    {
+      "district": "神岡區",
+      "aed_count": 25,
+      "aed_samples": [
+        "臺中市立神圳國中",
+        "臺中市神岡區岸裡國民小學",
+        "臺中市神岡區公所",
+        "臺中市立圖書館神岡分館"
+      ],
+      "hospital_count": 0,
+      "heavy_hospital_count": 0,
+      "hospitals": [],
+      "air_stations": 57,
+      "avg_pm25": 22.2,
+      "avg_temp": 26.5,
+      "avg_hum": 66.2,
+      "shelter_count": 55,
+      "shelter_capacity": 31462,
+      "shelter_samples": [
+        "臺中市神岡區神岡里神岡路30號",
+        "臺中市神岡區神岡里神岡路95號",
+        "臺中市神岡區圳堵里三民路643號"
+      ],
+      "hydrant_count": 727,
+      "accident_count": 232,
+      "accident_deaths": 0,
+      "accident_injuries": 144,
+      "accident_night_count": 50,
+      "accident_night_ratio": 21.6,
+      "top_accident_cause": "84",
+      "disaster_park_count": 1,
+      "disaster_park_capacity": 5856,
+      "disaster_park_names": [
+        "豐洲公園"
+      ],
+      "evac_map_villages": 16,
+      "safety_score": 64.6,
+      "grade": "B"
+    },
+    {
+      "district": "大肚區",
+      "aed_count": 46,
+      "aed_samples": [
+        "臺中市大肚區永順國民小學",
+        "台中市大肚區大道國中",
+        "臺中市大肚區追分國民小學",
+        "臺中市大肚區公所"
+      ],
+      "hospital_count": 0,
+      "heavy_hospital_count": 0,
+      "hospitals": [],
+      "air_stations": 29,
+      "avg_pm25": 26.7,
+      "avg_temp": 25.9,
+      "avg_hum": 67.8,
+      "shelter_count": 63,
+      "shelter_capacity": 26819,
+      "shelter_samples": [
+        "臺中市大肚區南榮路101號",
+        "臺中市大肚區沙田路一段632號",
+        "臺中市大肚區興和路324號"
+      ],
+      "hydrant_count": 447,
+      "accident_count": 154,
+      "accident_deaths": 0,
+      "accident_injuries": 109,
+      "accident_night_count": 40,
+      "accident_night_ratio": 26.0,
+      "top_accident_cause": "84",
+      "disaster_park_count": 2,
+      "disaster_park_capacity": 12530,
+      "disaster_park_names": [
+        "大肚運動公園(大肚環保運動公園)",
+        "王田社區運動公園"
+      ],
+      "evac_map_villages": 17,
+      "safety_score": 65.3,
+      "grade": "B"
+    },
+    {
+      "district": "沙鹿區",
+      "aed_count": 43,
+      "aed_samples": [
+        "臺中市政府警察局清水分局光華派出所",
+        "臺中市立北勢國民中學",
+        "交通部民用航空局臺中航空站",
+        "臺中市政府地方稅務局沙鹿分局"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 1,
+      "hospitals": [
+        {
+          "name": "光田醫療社團法人光田綜合醫院向上院區",
+          "level": "重度級"
+        }
+      ],
+      "air_stations": 35,
+      "avg_pm25": 23.0,
+      "avg_temp": 26.2,
+      "avg_hum": 62.9,
+      "shelter_count": 304,
+      "shelter_capacity": 147827,
+      "shelter_samples": [
+        "臺中市沙鹿區鎮南路二段61號",
+        "臺中市沙鹿區臺灣大道六段960號",
+        "臺中市沙鹿區臺灣大道六段966號"
+      ],
+      "hydrant_count": 1095,
+      "accident_count": 445,
+      "accident_deaths": 0,
+      "accident_injuries": 253,
+      "accident_night_count": 127,
+      "accident_night_ratio": 28.5,
+      "top_accident_cause": "7",
+      "disaster_park_count": 3,
+      "disaster_park_capacity": 23426,
+      "disaster_park_names": [
+        "鎮立公園",
+        "鹿鳴公園",
+        "六福公園"
+      ],
+      "evac_map_villages": 21,
+      "safety_score": 77.3,
+      "grade": "A"
+    },
+    {
+      "district": "龍井區",
+      "aed_count": 37,
+      "aed_samples": [
+        "台中市龍井區龍泉國小",
+        "臺中市立龍津高級中等學校",
+        "臺中市立四箴國民中學",
+        "台灣電力公司台中發電廠"
+      ],
+      "hospital_count": 0,
+      "heavy_hospital_count": 0,
+      "hospitals": [],
+      "air_stations": 54,
+      "avg_pm25": 21.5,
+      "avg_temp": 25.7,
+      "avg_hum": 61.8,
+      "shelter_count": 97,
+      "shelter_capacity": 46474,
+      "shelter_samples": [
+        "臺中市龍井區海尾路240巷42號",
+        "臺中市龍井區工業路182巷29號",
+        "臺中市龍井區台西南路211號"
+      ],
+      "hydrant_count": 597,
+      "accident_count": 271,
+      "accident_deaths": 1,
+      "accident_injuries": 172,
+      "accident_night_count": 64,
+      "accident_night_ratio": 23.6,
+      "top_accident_cause": "84",
+      "disaster_park_count": 1,
+      "disaster_park_capacity": 5334,
+      "disaster_park_names": [
+        "拍瀑拉水里社公園"
+      ],
+      "evac_map_villages": 16,
+      "safety_score": 67.1,
+      "grade": "B"
+    },
+    {
+      "district": "梧棲區",
+      "aed_count": 36,
+      "aed_samples": [
+        "臺中市梧棲區永寧國民小學",
+        "臺中市梧棲區中港國民小學",
+        "臺中市梧棲區大德國民小學",
+        "愛地雅工業股份有限公司"
+      ],
+      "hospital_count": 1,
+      "heavy_hospital_count": 1,
+      "hospitals": [
+        {
+          "name": "童綜合醫療社團法人童綜合醫院",
+          "level": "重度級"
+        }
+      ],
+      "air_stations": 106,
+      "avg_pm25": 20.5,
+      "avg_temp": 24.8,
+      "avg_hum": 66.6,
+      "shelter_count": 330,
+      "shelter_capacity": 103694,
+      "shelter_samples": [
+        "臺中市梧棲區中央路二段307號之4",
+        "臺中市梧棲區中央路二段307號之2",
+        "臺中市梧棲區中央路二段321號"
+      ],
+      "hydrant_count": 659,
+      "accident_count": 246,
+      "accident_deaths": 0,
+      "accident_injuries": 154,
+      "accident_night_count": 49,
+      "accident_night_ratio": 19.9,
+      "top_accident_cause": "7",
+      "disaster_park_count": 2,
+      "disaster_park_capacity": 11878,
+      "disaster_park_names": [
+        "頂魚寮公園",
+        "情人公園"
+      ],
+      "evac_map_villages": 14,
+      "safety_score": 75.0,
+      "grade": "A"
+    },
+    {
+      "district": "清水區",
+      "aed_count": 57,
+      "aed_samples": [
+        "臺中市清水區建國國民小學",
+        "臺中市政府警察局清水分局清水派出所",
+        "臺中市文化資產處(牛罵頭遺址文化園區)",
+        "臺中市清水區公所"
+      ],
+      "hospital_count": 0,
+      "heavy_hospital_count": 0,
+      "hospitals": [],
+      "air_stations": 36,
+      "avg_pm25": 21.7,
+      "avg_temp": 25.2,
+      "avg_hum": 77.0,
+      "shelter_count": 169,
+      "shelter_capacity": 177083,
+      "shelter_samples": [
+        "臺中市清水區神清路6-1號",
+        "臺中市清水區鰲海路325號",
+        "臺中市清水區吳厝路35號"
+      ],
+      "hydrant_count": 785,
+      "accident_count": 277,
+      "accident_deaths": 1,
+      "accident_injuries": 179,
+      "accident_night_count": 64,
+      "accident_night_ratio": 23.1,
+      "top_accident_cause": "84",
+      "disaster_park_count": 0,
+      "disaster_park_capacity": 0,
+      "disaster_park_names": [],
+      "evac_map_villages": 32,
+      "safety_score": 72.5,
+      "grade": "A"
+    },
+    {
+      "district": "大甲區",
+      "aed_count": 47,
+      "aed_samples": [
+        "台中市立大甲國民中學",
+        "臺中市大甲區日南國民小學",
+        "臺中市大甲區文昌國民小學",
+        "台中市大甲區大甲國小"
+      ],
+      "hospital_count": 2,
+      "heavy_hospital_count": 1,
+      "hospitals": [
+        {
+          "name": "光田醫療社團法人光田綜合醫院大甲院區",
+          "level": "重度級"
+        },
+        {
+          "name": "李綜合醫療社團法人大甲李綜合醫院",
+          "level": "中度級"
+        }
+      ],
+      "air_stations": 61,
+      "avg_pm25": 25.5,
+      "avg_temp": 24.9,
+      "avg_hum": 60.0,
+      "shelter_count": 224,
+      "shelter_capacity": 143466,
+      "shelter_samples": [
+        "臺中市大甲區幸福里5鄰長安路福祥巷58號",
+        "臺中市大甲區日南里19鄰幼獅路33號",
+        "臺中市大甲區日南里19鄰工一路24號"
+      ],
+      "hydrant_count": 873,
+      "accident_count": 252,
+      "accident_deaths": 0,
+      "accident_injuries": 130,
+      "accident_night_count": 57,
+      "accident_night_ratio": 22.6,
+      "top_accident_cause": "84",
+      "disaster_park_count": 2,
+      "disaster_park_capacity": 8644,
+      "disaster_park_names": [
+        "中山公園",
+        "日本南公園"
+      ],
+      "evac_map_villages": 29,
+      "safety_score": 77.1,
+      "grade": "A"
+    },
+    {
+      "district": "外埔區",
+      "aed_count": 20,
+      "aed_samples": [
+        "臺中市外埔區安定國民小學",
+        "臺中市外埔區衛生所",
+        "中華民國農會休閒綜合農牧場",
+        "臺中市外埔區公所"
+      ],
+      "hospital_count": 0,
+      "heavy_hospital_count": 0,
+      "hospitals": [],
+      "air_stations": 12,
+      "avg_pm25": 19.4,
+      "avg_temp": 26.5,
+      "avg_hum": 66.9,
+      "shelter_count": 12,
+      "shelter_capacity": 4057,
+      "shelter_samples": [
+        "臺中市外埔區大同里23鄰甲后路三段923號",
+        "臺中市外埔區鐵山里17鄰長生路814號",
+        "臺中市外埔區鐵山里17鄰長生路812號"
+      ],
+      "hydrant_count": 344,
+      "accident_count": 64,
+      "accident_deaths": 0,
+      "accident_injuries": 39,
+      "accident_night_count": 14,
+      "accident_night_ratio": 21.9,
+      "top_accident_cause": "84",
+      "disaster_park_count": 0,
+      "disaster_park_capacity": 0,
+      "disaster_park_names": [],
+      "evac_map_villages": 11,
+      "safety_score": 58.3,
+      "grade": "B"
+    },
+    {
+      "district": "大安區",
+      "aed_count": 16,
+      "aed_samples": [
+        "臺中市大安區大安國民小學",
+        "臺中市立大安國民中學",
+        "臺中市立圖書館大安分館",
+        "臺中市大安區三光國民小學"
+      ],
+      "hospital_count": 0,
+      "heavy_hospital_count": 0,
+      "hospitals": [],
+      "air_stations": 13,
+      "avg_pm25": 17.4,
+      "avg_temp": 21.6,
+      "avg_hum": 53.4,
+      "shelter_count": 2,
+      "shelter_capacity": 749,
+      "shelter_samples": [
+        "臺中市大安區中庄里中山南路343號",
+        "臺中市大安區中庄里興安路326號"
+      ],
+      "hydrant_count": 215,
+      "accident_count": 30,
+      "accident_deaths": 0,
+      "accident_injuries": 20,
+      "accident_night_count": 3,
+      "accident_night_ratio": 10.0,
+      "top_accident_cause": "59",
+      "disaster_park_count": 0,
+      "disaster_park_capacity": 0,
+      "disaster_park_names": [],
+      "evac_map_villages": 12,
+      "safety_score": 53.4,
+      "grade": "C"
+    }
+  ]
+}

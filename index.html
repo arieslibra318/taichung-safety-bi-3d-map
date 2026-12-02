@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TAICHUNG SAFETY BI. 臺中 29 區生活安全與品質 3D 六角浮島地圖</title>
+  <link rel="stylesheet" href="./ui.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body data-theme="day">
+  <div id="app">
+    <main id="stage" aria-label="互動式 3D 臺中 29 區生活安全六角浮島場景">
+      <canvas id="webgl-canvas" aria-label="3D 臺中生活安全浮島畫布"></canvas>
+      <div id="labels" aria-hidden="false"></div>
+
+      <!-- Loading Overlay -->
+      <div id="loading-overlay" class="loading-overlay" role="status" aria-live="polite">
+        <div class="loading-pill">
+          <span class="loading-spinner" aria-hidden="true"></span>
+          <span id="loading-text">正在建置臺中 29 區生活安全 BI 3D 浮島…</span>
+        </div>
+      </div>
+
+      <!-- Top-left Brand Banner & Floating Pill Toolbars -->
+      <header class="hud-top-left">
+        <div class="brand-card">
+          <div class="brand-wordmark">TAICHUNG<br />SAFETY BI.</div>
+          <div class="brand-meta">
+            <div class="brand-title">臺中 29 區生活安全防護網</div>
+            <div class="brand-sub">OPEN DATA × 3D HEX ISLANDS</div>
+          </div>
+        </div>
+
+        <div class="toolbar-row">
+          <div class="pill-group" role="group" aria-label="日夜時段切換">
+            <button class="pill-btn" data-time="dawn" title="清晨 06:00">
+              <span class="icon">🌅</span><span>清晨</span>
+            </button>
+            <button class="pill-btn active" data-time="day" title="白天 12:00">
+              <span class="icon">☀️</span><span>白天</span>
+            </button>
+            <button class="pill-btn" data-time="dusk" title="黃昏 18:00">
+              <span class="icon">🌇</span><span>黃昏</span>
+            </button>
+            <button class="pill-btn" data-time="night" title="夜晚 21:00">
+              <span class="icon">🌙</span><span>夜晚</span>
+            </button>
+          </div>
+
+          <div class="pill-group" role="group" aria-label="圖層與模式控制">
+            <button class="pill-btn active" id="btn-labels" title="顯示/隱藏行政區名牌">
+              <span class="icon">🏷️</span><span>名牌</span>
+            </button>
+            <button class="pill-btn active" id="btn-couriers" title="顯示/隱藏巡防角色">
+              <span class="icon">🚑</span><span>巡防</span>
+            </button>
+            <button class="pill-btn active" id="btn-flows" title="顯示/隱藏跨區聯防動線">
+              <span class="icon">🔗</span><span>動線</span>
+            </button>
+            <button class="pill-btn" id="btn-pause" title="暫停/繼續模擬">
+              <span class="icon">⏸</span><span>暫停</span>
+            </button>
+            <button class="pill-btn" id="btn-aerial" title="切換鳥瞰視角">
+              <span class="icon">🦅</span><span>鳥瞰</span>
+            </button>
+            <button class="pill-btn" id="btn-log" title="開啟/關閉聯防動態日誌">
+              <span class="icon">📋</span><span>日誌</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- BI Metric Layer Switcher (scales all 29 3D data pillars & labels live) -->
+        <div class="toolbar-row">
+          <div class="pill-group" role="group" aria-label="3D BI 指標光柱圖層切換">
+            <span class="pill-prefix">BI 圖層</span>
+            <button class="pill-btn active" data-metric="safetyScore" title="綜合生活安全韌性評分 (0–100)">
+              <span class="icon">🛡️</span><span>綜合韌性</span>
+            </button>
+            <button class="pill-btn" data-metric="aedCount" title="臺中市AED救助設置地點 (1,539處)">
+              <span class="icon">❤️</span><span>AED</span>
+            </button>
+            <button class="pill-btn" data-metric="shelterCapacity" title="防空疏散避難容納人數 (645萬人)">
+              <span class="icon">🏠</span><span>避難容量</span>
+            </button>
+            <button class="pill-btn" data-metric="hydrantCount" title="消防栓水源位置數量 (20,763支)">
+              <span class="icon">🚒</span><span>消防栓</span>
+            </button>
+            <button class="pill-btn" data-metric="avgPm25" title="環保局每10分鐘微型空品感測 PM2.5">
+              <span class="icon">💨</span><span>PM2.5</span>
+            </button>
+            <button class="pill-btn" data-metric="accidentCount" title="警察局115年9月交通事故件數 (12,268件)">
+              <span class="icon">🚦</span><span>交通事故</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Top-right Quick Actions -->
+      <div class="hud-top-right">
+        <button class="quick-btn" id="btn-overview" title="回到全景視角 (Esc)">
+          <span>↗</span><span>全景</span>
+        </button>
+      </div>
+
+      <!-- Left Floating BI Detail Drawer -->
+      <article id="detail-card" class="detail-card hidden" aria-live="polite" inert>
+        <div class="detail-header">
+          <div>
+            <div class="detail-eyebrow" id="detail-eyebrow">DISTRICT 01 · 市區核心</div>
+            <h2 class="detail-title" id="detail-title">西屯區</h2>
+            <p class="detail-subtitle" id="detail-subtitle">XITUN DISTRICT</p>
+          </div>
+          <button class="close-btn" id="btn-close-detail" aria-label="關閉詳情">✕</button>
+        </div>
+
+        <!-- 6-KPI BI Matrix -->
+        <div class="kpi-grid" id="detail-kpi-grid"></div>
+
+        <p class="detail-summary" id="detail-summary"></p>
+        <div class="detail-transit" id="detail-transit"></div>
+
+        <div class="detail-section">
+          <div class="section-label" id="detail-items-label">跨局處實測安全指標</div>
+          <ul class="detail-items" id="detail-items"></ul>
+        </div>
+        <div class="detail-section" id="detail-links-section">
+          <div class="section-label" id="detail-links-label">跨區急救與防災聯防動線</div>
+          <div class="chip-list" id="detail-chips"></div>
+        </div>
+      </article>
+
+      <!-- Floating City Log Panel -->
+      <aside id="city-log" class="city-log hidden" aria-label="臺中安全聯防動態日誌" inert>
+        <div class="log-header">
+          <div>
+            <span class="log-eyebrow">SAFETY LOG</span>
+            <span class="log-title">臺中跨區聯防巡檢日誌</span>
+          </div>
+          <button class="close-btn" id="btn-close-log" aria-label="關閉日誌">✕</button>
+        </div>
+        <ul class="log-list" id="log-list"></ul>
+      </aside>
+    </main>
+
+    <!-- Right District BI & Flow Index Sidebar -->
+    <aside class="sidebar" aria-label="臺中 29 行政區生活安全 BI 索引">
+      <div class="sidebar-top">
+        <div class="sidebar-eyebrow">TAICHUNG OPEN DATA · 29 DISTRICTS</div>
+        <h1 class="sidebar-heading">把台中安全網，立體化。</h1>
+        <p class="sidebar-desc" id="sidebar-desc">
+          整合臺中市政府 8 筆跨局處實測開放資料（46,767 筆紀錄）<br />
+          點擊浮島或切換上方 BI 圖層，即時比較 29 區防護能量。
+        </p>
+
+        <!-- City-wide BI Summary Ribbon -->
+        <div class="city-kpi-strip" id="city-kpi-strip"></div>
+
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="搜尋行政區、醫院、防災公園、肇因…"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="cat-filter-row" role="group" aria-label="生活圈篩選">
+          <button type="button" class="cat-pill active" data-cat="all">全部</button>
+          <button type="button" class="cat-pill" data-cat="市區核心">市區核心</button>
+          <button type="button" class="cat-pill" data-cat="屯區生活圈">屯區</button>
+          <button type="button" class="cat-pill" data-cat="海線廊道">海線</button>
+          <button type="button" class="cat-pill" data-cat="山線聚落">山線</button>
+        </div>
+
+        <div class="tab-bar" role="tablist">
+          <button class="tab-btn active" data-tab="islands" role="tab" aria-selected="true">
+            行政區 BI <span class="tab-count" id="count-islands">29</span>
+          </button>
+          <button class="tab-btn" data-tab="flows" role="tab" aria-selected="false">
+            聯防動線 <span class="tab-count" id="count-flows">18</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="sidebar-list" id="sidebar-list"></div>
+    </aside>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

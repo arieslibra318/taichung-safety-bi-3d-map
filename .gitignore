@@ -1,0 +1,17 @@
+# Environment & secrets
+.env
+.env.*
+api.txt
+
+# Unrelated course folder items
+gas-backend/
+personal-site/
+
+# Re-downloadable raw open-data CSVs (~7.7 MB; run scripts/fetch_taichung_data.py to regenerate)
+data/raw/
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
