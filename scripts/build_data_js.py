@@ -1,4 +1,6 @@
 import json
+import math
+import os
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -50,8 +52,67 @@ ORDERED_DISTRICTS = [
 ]
 
 
-def fmt_int(n: int) -> str:
-    return f"{int(n):,}"
+def safe_int(n, default: int = 0) -> int:
+    if n is None or isinstance(n, bool):
+        return default
+    try:
+        val = float(n)
+        return int(round(val)) if math.isfinite(val) else default
+    except (TypeError, ValueError):
+        return default
+
+
+def safe_float(n, default: float | None = None) -> float | None:
+    if n is None or isinstance(n, bool):
+        return default
+    try:
+        val = float(n)
+        return val if math.isfinite(val) else default
+    except (TypeError, ValueError):
+        return default
+
+
+def fmt_int(n) -> str:
+    return f"{safe_int(n):,}"
+
+
+def normalize_district_record(raw_d: dict | None, dist_name: str) -> dict:
+    src = raw_d if isinstance(raw_d, dict) else {}
+    hospitals = [
+        {
+            "name": str(h.get("name") or "").strip(),
+            "level": str(h.get("level") or "急救責任醫院").strip(),
+        }
+        for h in (src.get("hospitals") or [])
+        if isinstance(h, dict) and h.get("name")
+    ]
+    return {
+        "district": dist_name,
+        "safety_score": safe_float(src.get("safety_score"), 50.0),
+        "grade": str(src.get("grade") or "C").strip(),
+        "aed_count": max(0, safe_int(src.get("aed_count"), 0)),
+        "aed_samples": [str(s).strip() for s in (src.get("aed_samples") or []) if s],
+        "hospital_count": max(0, safe_int(src.get("hospital_count"), 0)),
+        "heavy_hospital_count": max(0, safe_int(src.get("heavy_hospital_count"), 0)),
+        "hospitals": hospitals,
+        "air_stations": max(0, safe_int(src.get("air_stations"), 0)),
+        "avg_pm25": safe_float(src.get("avg_pm25"), None),
+        "avg_temp": safe_float(src.get("avg_temp"), None),
+        "avg_hum": safe_float(src.get("avg_hum"), None),
+        "shelter_count": max(0, safe_int(src.get("shelter_count"), 0)),
+        "shelter_capacity": max(0, safe_int(src.get("shelter_capacity"), 0)),
+        "shelter_samples": [str(s).strip() for s in (src.get("shelter_samples") or []) if s],
+        "hydrant_count": max(0, safe_int(src.get("hydrant_count"), 0)),
+        "accident_count": max(0, safe_int(src.get("accident_count"), 0)),
+        "accident_deaths": max(0, safe_int(src.get("accident_deaths"), 0)),
+        "accident_injuries": max(0, safe_int(src.get("accident_injuries"), 0)),
+        "accident_night_ratio": max(0.0, safe_float(src.get("accident_night_ratio"), 0.0) or 0.0),
+        "top_accident_cause": str(src.get("top_accident_cause") or "資料統計中").strip(),
+        "disaster_park_count": max(0, safe_int(src.get("disaster_park_count"), 0)),
+        "disaster_park_capacity": max(0, safe_int(src.get("disaster_park_capacity"), 0)),
+        "disaster_park_names": [str(s).strip() for s in (src.get("disaster_park_names") or []) if s],
+        "evac_map_villages": max(0, safe_int(src.get("evac_map_villages"), 0)),
+    }
 
 
 def build_summary(d: dict, cat: str) -> str:
@@ -80,7 +141,7 @@ def build_items(d: dict) -> list[dict]:
     # 2. Shelters & Disaster Parks
     dp_names = "、".join(d["disaster_park_names"][:2])
     dp_part = (
-        f"防災公園 {d['disaster_park_count']} 座（{dp_names}，可容納 {fmt_int(d['disaster_park_capacity'])} 人）"
+        f"防災公園 {d['disaster_park_count']} 座（{dp_names or '區內防災公園'}，可容納 {fmt_int(d['disaster_park_capacity'])} 人）"
         if d["disaster_park_count"] > 0
         else "以鄰里學校及防空避難地下室為主"
     )
@@ -90,7 +151,6 @@ def build_items(d: dict) -> list[dict]:
     )
 
     # 3. Fire, Air & Traffic Risk
-    pm_str = f"{d['avg_pm25']} μg/m³（{d['air_stations']} 站）" if d["avg_pm25"] is not None else "無微測站"
     risk_desc = (
         f"消防栓水源 {fmt_int(d['hydrant_count'])} 支；115年9月交通事故 {fmt_int(d['accident_count'])} 件"
         f"（傷 {fmt_int(d['accident_injuries'])}、亡 {d['accident_deaths']}，夜間佔 {d['accident_night_ratio']}%），"
@@ -116,13 +176,32 @@ def build_items(d: dict) -> list[dict]:
     ]
 
 
+def atomic_write_text(path: Path, text: str, encoding: str = "utf-8") -> None:
+    tmp_path = path.with_suffix(path.suffix + ".tmp")
+    tmp_path.write_text(text, encoding=encoding)
+    os.replace(tmp_path, path)
+
+
 def main():
+    if not IN_FILE.exists():
+        raise FileNotFoundError(f"Missing aggregated JSON: {IN_FILE}. Run scripts/fetch_taichung_data.py first.")
+
     raw = json.loads(IN_FILE.read_text(encoding="utf-8"))
-    by_name = {d["district"]: d for d in raw["districts"]}
+    if not isinstance(raw, dict) or not isinstance(raw.get("districts"), list):
+        raise ValueError("Invalid taichung_safety_29.json structure: expected dict with 'districts' list.")
+
+    by_name = {}
+    for item in raw["districts"]:
+        if isinstance(item, dict) and item.get("district"):
+            key = str(item["district"]).strip().replace("台", "臺")
+            by_name[key] = item
 
     islands = []
+    missing_districts = []
     for idx, dist_name in enumerate(ORDERED_DISTRICTS, start=1):
-        d = by_name[dist_name]
+        if dist_name not in by_name:
+            missing_districts.append(dist_name)
+        d = normalize_district_record(by_name.get(dist_name), dist_name)
         meta = DISTRICT_META[dist_name]
         pm_label = f"PM2.5 {d['avg_pm25']} μg/m³" if d["avg_pm25"] is not None else "無微測站"
         islands.append({
@@ -163,6 +242,9 @@ def main():
                 "evacMapVillages": d["evac_map_villages"],
             },
         })
+
+    if missing_districts:
+        print(f"[WARN] Missing districts in JSON (filled with safe defaults): {missing_districts}", flush=True)
 
     # Verify all 29 islands are connected via hex adjacency
     coords = {i["id"]: (i["q"], i["r"]) for i in islands}
@@ -208,16 +290,29 @@ def main():
         {"id": "F18", "from": "daya", "to": "shengang", "role": "工業區安檢隊", "resource": "消防水源巡檢", "color": "#7a8f5c", "title": "大雅↔神岡中科清泉崗安全帶", "description": "覆蓋中科周邊、清泉崗與神岡工業聚落，整合密集消防栓水源與 10 分鐘即時微型空品感測網。"},
     ]
 
-    valid_pms = [d["avg_pm25"] for d in raw["districts"] if d["avg_pm25"] is not None]
-    city_avg_pm25 = round(sum(valid_pms) / len(valid_pms), 1) if valid_pms else 0
+    valid_pms = [i["metrics"]["avgPm25"] for i in islands if i["metrics"]["avgPm25"] is not None]
+    city_avg_pm25 = round(sum(valid_pms) / len(valid_pms), 1) if valid_pms else 0.0
+
+    raw_totals = raw.get("totals") if isinstance(raw.get("totals"), dict) else {}
+    totals = {
+        "aed": safe_int(raw_totals.get("aed"), sum(i["metrics"]["aedCount"] for i in islands)),
+        "hospitals": safe_int(raw_totals.get("hospitals"), sum(i["metrics"]["hospitalCount"] for i in islands)),
+        "air_stations": safe_int(raw_totals.get("air_stations"), sum(i["metrics"]["airStations"] for i in islands)),
+        "shelters": safe_int(raw_totals.get("shelters"), sum(i["metrics"]["shelterCount"] for i in islands)),
+        "shelter_capacity": safe_int(raw_totals.get("shelter_capacity"), sum(i["metrics"]["shelterCapacity"] for i in islands)),
+        "hydrants": safe_int(raw_totals.get("hydrants"), sum(i["metrics"]["hydrantCount"] for i in islands)),
+        "accidents": safe_int(raw_totals.get("accidents"), sum(i["metrics"]["accidentCount"] for i in islands)),
+        "disaster_parks": safe_int(raw_totals.get("disaster_parks"), sum(i["metrics"]["disasterParkCount"] for i in islands)),
+        "evac_maps": safe_int(raw_totals.get("evac_maps"), sum(i["metrics"]["evacMapVillages"] for i in islands)),
+    }
 
     city_summary = {
-        "generatedAt": raw["generated_at"],
-        "totals": raw["totals"],
+        "generatedAt": str(raw.get("generated_at") or ""),
+        "totals": totals,
         "avgPm25": city_avg_pm25,
         "districtCount": len(islands),
         "flowCount": len(flows),
-        "datasets": raw["datasets"],
+        "datasets": raw.get("datasets") if isinstance(raw.get("datasets"), dict) else {},
     }
 
     day_presets = {
@@ -288,7 +383,7 @@ def main():
         f"export const FLOWS = {json.dumps(flows, ensure_ascii=False, indent=2)};\n\n"
         f"export const DAY_PRESETS = {json.dumps(day_presets, ensure_ascii=False, indent=2)};\n"
     )
-    OUT_FILE.write_text(js_code, encoding="utf-8")
+    atomic_write_text(OUT_FILE, js_code, encoding="utf-8")
     print(f"Generated {OUT_FILE.name}: {len(islands)} islands (100% connected), {len(flows)} flows, {len(js_code):,} chars.")
 
 

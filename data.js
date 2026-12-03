@@ -3,19 +3,19 @@ export const HEX_R = 2.02;
 export const HEX_SPACING = 2.34;
 
 export const CITY_SUMMARY = {
-  "generatedAt": "2026-12-02T02:20:05.006557+00:00",
+  "generatedAt": "2026-12-03T07:41:56.101642+00:00",
   "totals": {
     "aed": 1539,
     "hospitals": 23,
     "air_stations": 1165,
-    "shelters": 10346,
-    "shelter_capacity": 6456746,
+    "shelters": 10354,
+    "shelter_capacity": 6460652,
     "hydrants": 20763,
     "accidents": 12268,
     "disaster_parks": 40,
     "evac_maps": 623
   },
-  "avgPm25": 23.7,
+  "avgPm25": 22.8,
   "districtCount": 29,
   "flowCount": 18,
   "datasets": {
@@ -59,7 +59,7 @@ export const ISLANDS = [
     "id": "xitun",
     "num": "01",
     "name": "西屯區",
-    "subtitle": "XITUN DISTRICT · 韌性 90.2 分（S 級）",
+    "subtitle": "XITUN DISTRICT · 韌性 90.7 分（S 級）",
     "district": "市區核心",
     "category": "市區核心",
     "q": -1,
@@ -67,8 +67,8 @@ export const ISLANDS = [
     "accentColor": "#db6a41",
     "deckColor": "#efe2d2",
     "landmarkStyle": "medical_hub",
-    "transit": "🛡️ 安全評級 S 級（90.2 分）｜💨 PM2.5 27.6 μg/m³｜🌙 夜間事故佔比 25.7%",
-    "summary": "屬於「市區核心」，綜合生活安全韌性指標 90.2 分（S 級）。設有 2 家急救責任醫院（含重度級 2 家）、建置 159 處公共 AED 與 1,659 支消防栓；防空避難設施可容納 1,360,918 人，即時感測均 PM2.5 約 27.6 μg/m³。",
+    "transit": "🛡️ 安全評級 S 級（90.7 分）｜💨 PM2.5 25.5 μg/m³｜🌙 夜間事故佔比 25.7%",
+    "summary": "屬於「市區核心」，綜合生活安全韌性指標 90.7 分（S 級）。設有 2 家急救責任醫院（含重度級 2 家）、建置 159 處公共 AED 與 1,659 支消防栓；防空避難設施可容納 1,355,109 人，即時感測均 PM2.5 約 25.5 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -77,33 +77,33 @@ export const ISLANDS = [
       },
       {
         "title": "防空避難與防災公園",
-        "tag": "容納 1,360,918 人",
-        "desc": "防空避難設施共 1,620 處、總容納 1,360,918 人；防災公園 1 座（西大墩公園，可容納 8,872 人），並完整建置 39 里簡易疏散避難圖。"
+        "tag": "容納 1,355,109 人",
+        "desc": "防空避難設施共 1,612 處、總容納 1,355,109 人；防災公園 1 座（西大墩公園，可容納 8,872 人），並完整建置 39 里簡易疏散避難圖。"
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 27.6 · 事故 1,569",
-        "desc": "消防栓水源 1,659 支；115年9月交通事故 1,569 件（傷 950、亡 0，夜間佔 25.7%），主因為「84」。"
+        "tag": "PM2.5 25.5 · 事故 1,569",
+        "desc": "消防栓水源 1,659 支；115年9月交通事故 1,569 件（傷 950、亡 0，夜間佔 25.7%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 90.2,
+      "safetyScore": 90.7,
       "grade": "S",
       "aedCount": 159,
       "hospitalCount": 2,
       "heavyHospitalCount": 2,
       "airStations": 158,
-      "avgPm25": 27.6,
-      "avgTemp": 27.2,
-      "avgHum": 72.8,
-      "shelterCount": 1620,
-      "shelterCapacity": 1360918,
+      "avgPm25": 25.5,
+      "avgTemp": 27.3,
+      "avgHum": 62.7,
+      "shelterCount": 1612,
+      "shelterCapacity": 1355109,
       "hydrantCount": 1659,
       "accidentCount": 1569,
       "accidentDeaths": 0,
       "accidentInjuries": 950,
       "accidentNightRatio": 25.7,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 1,
       "disasterParkCapacity": 8872,
       "evacMapVillages": 39
@@ -113,7 +113,7 @@ export const ISLANDS = [
     "id": "beitun",
     "num": "02",
     "name": "北屯區",
-    "subtitle": "BEITUN DISTRICT · 韌性 84.7 分（S 級）",
+    "subtitle": "BEITUN DISTRICT · 韌性 84.9 分（S 級）",
     "district": "市區核心",
     "category": "市區核心",
     "q": 2,
@@ -121,8 +121,8 @@ export const ISLANDS = [
     "accentColor": "#d45d48",
     "deckColor": "#ede0d5",
     "landmarkStyle": "fire_command",
-    "transit": "🛡️ 安全評級 S 級（84.7 分）｜💨 PM2.5 23.5 μg/m³｜🌙 夜間事故佔比 25.2%",
-    "summary": "屬於「市區核心」，綜合生活安全韌性指標 84.7 分（S 級）。設有 1 家急救責任醫院、建置 115 處公共 AED 與 2,019 支消防栓；防空避難設施可容納 712,264 人，即時感測均 PM2.5 約 23.5 μg/m³。",
+    "transit": "🛡️ 安全評級 S 級（84.9 分）｜💨 PM2.5 22.5 μg/m³｜🌙 夜間事故佔比 25.2%",
+    "summary": "屬於「市區核心」，綜合生活安全韌性指標 84.9 分（S 級）。設有 1 家急救責任醫院、建置 115 處公共 AED 與 2,019 支消防栓；防空避難設施可容納 712,264 人，即時感測均 PM2.5 約 22.5 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -136,20 +136,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 23.5 · 事故 1,415",
-        "desc": "消防栓水源 2,019 支；115年9月交通事故 1,415 件（傷 754、亡 1，夜間佔 25.2%），主因為「84」。"
+        "tag": "PM2.5 22.5 · 事故 1,415",
+        "desc": "消防栓水源 2,019 支；115年9月交通事故 1,415 件（傷 754、亡 1，夜間佔 25.2%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 84.7,
+      "safetyScore": 84.9,
       "grade": "S",
       "aedCount": 115,
       "hospitalCount": 1,
       "heavyHospitalCount": 0,
       "airStations": 41,
-      "avgPm25": 23.5,
+      "avgPm25": 22.5,
       "avgTemp": 26.4,
-      "avgHum": 83.1,
+      "avgHum": 77.0,
       "shelterCount": 1034,
       "shelterCapacity": 712264,
       "hydrantCount": 2019,
@@ -157,7 +157,7 @@ export const ISLANDS = [
       "accidentDeaths": 1,
       "accidentInjuries": 754,
       "accidentNightRatio": 25.2,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 1,
       "disasterParkCapacity": 12864,
       "evacMapVillages": 42
@@ -167,7 +167,7 @@ export const ISLANDS = [
     "id": "north",
     "num": "03",
     "name": "北區",
-    "subtitle": "NORTH DISTRICT · 韌性 81.3 分（A 級）",
+    "subtitle": "NORTH DISTRICT · 韌性 81.7 分（A 級）",
     "district": "市區核心",
     "category": "市區核心",
     "q": 0,
@@ -175,8 +175,8 @@ export const ISLANDS = [
     "accentColor": "#c95360",
     "deckColor": "#eedfd9",
     "landmarkStyle": "medical_hub",
-    "transit": "🛡️ 安全評級 A 級（81.3 分）｜💨 PM2.5 26.2 μg/m³｜🌙 夜間事故佔比 28.9%",
-    "summary": "屬於「市區核心」，綜合生活安全韌性指標 81.3 分（A 級）。設有 2 家急救責任醫院（含重度級 1 家）、建置 82 處公共 AED 與 526 支消防栓；防空避難設施可容納 599,156 人，即時感測均 PM2.5 約 26.2 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（81.7 分）｜💨 PM2.5 25.8 μg/m³｜🌙 夜間事故佔比 28.9%",
+    "summary": "屬於「市區核心」，綜合生活安全韌性指標 81.7 分（A 級）。設有 2 家急救責任醫院（含重度級 1 家）、建置 82 處公共 AED 與 627 支消防栓；防空避難設施可容納 599,156 人，即時感測均 PM2.5 約 25.8 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -190,28 +190,28 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 26.2 · 事故 802",
-        "desc": "消防栓水源 526 支；115年9月交通事故 802 件（傷 520、亡 0，夜間佔 28.9%），主因為「84」。"
+        "tag": "PM2.5 25.8 · 事故 802",
+        "desc": "消防栓水源 627 支；115年9月交通事故 802 件（傷 520、亡 0，夜間佔 28.9%），主因為「轉彎或變換車道未依規定」。"
       }
     ],
     "metrics": {
-      "safetyScore": 81.3,
+      "safetyScore": 81.7,
       "grade": "A",
       "aedCount": 82,
       "hospitalCount": 2,
       "heavyHospitalCount": 1,
       "airStations": 24,
-      "avgPm25": 26.2,
-      "avgTemp": 26.4,
-      "avgHum": 87.4,
+      "avgPm25": 25.8,
+      "avgTemp": 26.1,
+      "avgHum": 48.5,
       "shelterCount": 834,
       "shelterCapacity": 599156,
-      "hydrantCount": 526,
+      "hydrantCount": 627,
       "accidentCount": 802,
       "accidentDeaths": 0,
       "accidentInjuries": 520,
       "accidentNightRatio": 28.9,
-      "topCause": "84",
+      "topCause": "轉彎或變換車道未依規定",
       "disasterParkCount": 4,
       "disasterParkCapacity": 55930,
       "evacMapVillages": 36
@@ -221,7 +221,7 @@ export const ISLANDS = [
     "id": "nantun",
     "num": "04",
     "name": "南屯區",
-    "subtitle": "NANTUN DISTRICT · 韌性 78.2 分（A 級）",
+    "subtitle": "NANTUN DISTRICT · 韌性 78.1 分（A 級）",
     "district": "市區核心",
     "category": "市區核心",
     "q": -1,
@@ -229,8 +229,8 @@ export const ISLANDS = [
     "accentColor": "#c75d46",
     "deckColor": "#ebded4",
     "landmarkStyle": "green_park",
-    "transit": "🛡️ 安全評級 A 級（78.2 分）｜💨 PM2.5 34.0 μg/m³｜🌙 夜間事故佔比 25.2%",
-    "summary": "屬於「市區核心」，綜合生活安全韌性指標 78.2 分（A 級）。設有 1 家急救責任醫院、建置 84 處公共 AED 與 1,201 支消防栓；防空避難設施可容納 799,845 人，即時感測均 PM2.5 約 34.0 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（78.1 分）｜💨 PM2.5 33.3 μg/m³｜🌙 夜間事故佔比 25.2%",
+    "summary": "屬於「市區核心」，綜合生活安全韌性指標 78.1 分（A 級）。設有 1 家急救責任醫院、建置 84 處公共 AED 與 1,201 支消防栓；防空避難設施可容納 799,845 人，即時感測均 PM2.5 約 33.3 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -244,20 +244,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 34.0 · 事故 1,002",
-        "desc": "消防栓水源 1,201 支；115年9月交通事故 1,002 件（傷 513、亡 0，夜間佔 25.2%），主因為「59」。"
+        "tag": "PM2.5 33.3 · 事故 1,002",
+        "desc": "消防栓水源 1,201 支；115年9月交通事故 1,002 件（傷 513、亡 0，夜間佔 25.2%），主因為「轉彎或變換車道未依規定」。"
       }
     ],
     "metrics": {
-      "safetyScore": 78.2,
+      "safetyScore": 78.1,
       "grade": "A",
       "aedCount": 84,
       "hospitalCount": 1,
       "heavyHospitalCount": 0,
       "airStations": 53,
-      "avgPm25": 34.0,
-      "avgTemp": 26.6,
-      "avgHum": 69.0,
+      "avgPm25": 33.3,
+      "avgTemp": 27.1,
+      "avgHum": 55.6,
       "shelterCount": 1013,
       "shelterCapacity": 799845,
       "hydrantCount": 1201,
@@ -265,7 +265,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 513,
       "accidentNightRatio": 25.2,
-      "topCause": "59",
+      "topCause": "轉彎或變換車道未依規定",
       "disasterParkCount": 3,
       "disasterParkCapacity": 61036,
       "evacMapVillages": 25
@@ -275,7 +275,7 @@ export const ISLANDS = [
     "id": "west",
     "num": "05",
     "name": "西區",
-    "subtitle": "WEST DISTRICT · 韌性 74.1 分（A 級）",
+    "subtitle": "WEST DISTRICT · 韌性 74.6 分（A 級）",
     "district": "市區核心",
     "category": "市區核心",
     "q": 0,
@@ -283,43 +283,43 @@ export const ISLANDS = [
     "accentColor": "#db7d3b",
     "deckColor": "#efe4d1",
     "landmarkStyle": "civic_core",
-    "transit": "🛡️ 安全評級 A 級（74.1 分）｜💨 PM2.5 31.5 μg/m³｜🌙 夜間事故佔比 28.2%",
-    "summary": "屬於「市區核心」，綜合生活安全韌性指標 74.1 分（A 級）。設有 1 家急救責任醫院、建置 76 處公共 AED 與 370 支消防栓；防空避難設施可容納 446,025 人，即時感測均 PM2.5 約 31.5 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（74.6 分）｜💨 PM2.5 31.1 μg/m³｜🌙 夜間事故佔比 28.2%",
+    "summary": "屬於「市區核心」，綜合生活安全韌性指標 74.6 分（A 級）。設有 1 家急救責任醫院、建置 79 處公共 AED 與 427 支消防栓；防空避難設施可容納 461,128 人，即時感測均 PM2.5 約 31.1 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
-        "tag": "AED 76 處 · 醫院 1 家",
-        "desc": "急救醫院：衛生福利部臺中醫院(中度級)。代表 AED 據點含 臺中市大墩文化中心、臺中市中興地政事務所 等共 76 處。"
+        "tag": "AED 79 處 · 醫院 1 家",
+        "desc": "急救醫院：衛生福利部臺中醫院(中度級)。代表 AED 據點含 臺中市大墩文化中心、臺中市中興地政事務所 等共 79 處。"
       },
       {
         "title": "防空避難與防災公園",
-        "tag": "容納 446,025 人",
-        "desc": "防空避難設施共 1,075 處、總容納 446,025 人；防災公園 2 座（萬壽公園、東興公園，可容納 10,959 人），並完整建置 25 里簡易疏散避難圖。"
+        "tag": "容納 461,128 人",
+        "desc": "防空避難設施共 1,094 處、總容納 461,128 人；防災公園 2 座（萬壽公園、東興公園，可容納 10,959 人），並完整建置 25 里簡易疏散避難圖。"
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 31.5 · 事故 628",
-        "desc": "消防栓水源 370 支；115年9月交通事故 628 件（傷 345、亡 0，夜間佔 28.2%），主因為「84」。"
+        "tag": "PM2.5 31.1 · 事故 628",
+        "desc": "消防栓水源 427 支；115年9月交通事故 628 件（傷 345、亡 0，夜間佔 28.2%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 74.1,
+      "safetyScore": 74.6,
       "grade": "A",
-      "aedCount": 76,
+      "aedCount": 79,
       "hospitalCount": 1,
       "heavyHospitalCount": 0,
       "airStations": 13,
-      "avgPm25": 31.5,
+      "avgPm25": 31.1,
       "avgTemp": 26.1,
-      "avgHum": 73.7,
-      "shelterCount": 1075,
-      "shelterCapacity": 446025,
-      "hydrantCount": 370,
+      "avgHum": 64.6,
+      "shelterCount": 1094,
+      "shelterCapacity": 461128,
+      "hydrantCount": 427,
       "accidentCount": 628,
       "accidentDeaths": 0,
       "accidentInjuries": 345,
       "accidentNightRatio": 28.2,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 2,
       "disasterParkCapacity": 10959,
       "evacMapVillages": 25
@@ -337,8 +337,8 @@ export const ISLANDS = [
     "accentColor": "#3f84bd",
     "deckColor": "#dfe8ef",
     "landmarkStyle": "medical_hub",
-    "transit": "🛡️ 安全評級 A 級（74.4 分）｜💨 PM2.5 35.9 μg/m³｜🌙 夜間事故佔比 28.8%",
-    "summary": "屬於「市區核心」，綜合生活安全韌性指標 74.4 分（A 級）。設有 1 家急救責任醫院（含重度級 1 家）、建置 65 處公共 AED 與 507 支消防栓；防空避難設施可容納 302,277 人，即時感測均 PM2.5 約 35.9 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（74.4 分）｜💨 PM2.5 34.8 μg/m³｜🌙 夜間事故佔比 28.8%",
+    "summary": "屬於「市區核心」，綜合生活安全韌性指標 74.4 分（A 級）。設有 1 家急救責任醫院（含重度級 1 家）、建置 65 處公共 AED 與 507 支消防栓；防空避難設施可容納 306,177 人，即時感測均 PM2.5 約 34.8 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -347,13 +347,13 @@ export const ISLANDS = [
       },
       {
         "title": "防空避難與防災公園",
-        "tag": "容納 302,277 人",
-        "desc": "防空避難設施共 457 處、總容納 302,277 人；防災公園 2 座（健康公園、半平厝公園，可容納 29,250 人），並完整建置 22 里簡易疏散避難圖。"
+        "tag": "容納 306,177 人",
+        "desc": "防空避難設施共 458 處、總容納 306,177 人；防災公園 2 座（健康公園、半平厝公園，可容納 29,250 人），並完整建置 22 里簡易疏散避難圖。"
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 35.9 · 事故 497",
-        "desc": "消防栓水源 507 支；115年9月交通事故 497 件（傷 327、亡 0，夜間佔 28.8%），主因為「84」。"
+        "tag": "PM2.5 34.8 · 事故 497",
+        "desc": "消防栓水源 507 支；115年9月交通事故 497 件（傷 327、亡 0，夜間佔 28.8%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
@@ -363,17 +363,17 @@ export const ISLANDS = [
       "hospitalCount": 1,
       "heavyHospitalCount": 1,
       "airStations": 17,
-      "avgPm25": 35.9,
+      "avgPm25": 34.8,
       "avgTemp": 27.6,
-      "avgHum": 83.0,
-      "shelterCount": 457,
-      "shelterCapacity": 302277,
+      "avgHum": 55.3,
+      "shelterCount": 458,
+      "shelterCapacity": 306177,
       "hydrantCount": 507,
       "accidentCount": 497,
       "accidentDeaths": 0,
       "accidentInjuries": 327,
       "accidentNightRatio": 28.8,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 2,
       "disasterParkCapacity": 29250,
       "evacMapVillages": 22
@@ -383,7 +383,7 @@ export const ISLANDS = [
     "id": "east",
     "num": "07",
     "name": "東區",
-    "subtitle": "EAST DISTRICT · 韌性 65.1 分（B 級）",
+    "subtitle": "EAST DISTRICT · 韌性 65.7 分（B 級）",
     "district": "市區核心",
     "category": "市區核心",
     "q": 2,
@@ -391,8 +391,8 @@ export const ISLANDS = [
     "accentColor": "#d46c3e",
     "deckColor": "#eee0d1",
     "landmarkStyle": "civic_core",
-    "transit": "🛡️ 安全評級 B 級（65.1 分）｜💨 PM2.5 34.0 μg/m³｜🌙 夜間事故佔比 28.2%",
-    "summary": "屬於「市區核心」，綜合生活安全韌性指標 65.1 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 38 處公共 AED 與 537 支消防栓；防空避難設施可容納 168,134 人，即時感測均 PM2.5 約 34.0 μg/m³。",
+    "transit": "🛡️ 安全評級 B 級（65.7 分）｜💨 PM2.5 31.2 μg/m³｜🌙 夜間事故佔比 28.2%",
+    "summary": "屬於「市區核心」，綜合生活安全韌性指標 65.7 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 38 處公共 AED 與 537 支消防栓；防空避難設施可容納 168,134 人，即時感測均 PM2.5 約 31.2 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -406,20 +406,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 34.0 · 事故 504",
-        "desc": "消防栓水源 537 支；115年9月交通事故 504 件（傷 336、亡 2，夜間佔 28.2%），主因為「84」。"
+        "tag": "PM2.5 31.2 · 事故 504",
+        "desc": "消防栓水源 537 支；115年9月交通事故 504 件（傷 336、亡 2，夜間佔 28.2%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 65.1,
+      "safetyScore": 65.7,
       "grade": "B",
       "aedCount": 38,
       "hospitalCount": 0,
       "heavyHospitalCount": 0,
       "airStations": 19,
-      "avgPm25": 34.0,
+      "avgPm25": 31.2,
       "avgTemp": 27.6,
-      "avgHum": 83.5,
+      "avgHum": 90.0,
       "shelterCount": 249,
       "shelterCapacity": 168134,
       "hydrantCount": 537,
@@ -427,7 +427,7 @@ export const ISLANDS = [
       "accidentDeaths": 2,
       "accidentInjuries": 336,
       "accidentNightRatio": 28.2,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 2,
       "disasterParkCapacity": 25117,
       "evacMapVillages": 17
@@ -437,7 +437,7 @@ export const ISLANDS = [
     "id": "central",
     "num": "08",
     "name": "中區",
-    "subtitle": "CENTRAL DISTRICT · 韌性 65.1 分（B 級）",
+    "subtitle": "CENTRAL DISTRICT · 韌性 62.5 分（B 級）",
     "district": "市區核心",
     "category": "市區核心",
     "q": 1,
@@ -445,43 +445,43 @@ export const ISLANDS = [
     "accentColor": "#d98634",
     "deckColor": "#f0e3cf",
     "landmarkStyle": "civic_core",
-    "transit": "🛡️ 安全評級 B 級（65.1 分）｜💨 PM2.5 32.2 μg/m³｜🌙 夜間事故佔比 27.1%",
-    "summary": "屬於「市區核心」，綜合生活安全韌性指標 65.1 分（B 級）。設有 1 家急救責任醫院、建置 29 處公共 AED 與 277 支消防栓；防空避難設施可容納 115,677 人，即時感測均 PM2.5 約 32.2 μg/m³。",
+    "transit": "🛡️ 安全評級 B 級（62.5 分）｜💨 PM2.5 30.0 μg/m³｜🌙 夜間事故佔比 27.1%",
+    "summary": "屬於「市區核心」，綜合生活安全韌性指標 62.5 分（B 級）。設有 1 家急救責任醫院、建置 26 處公共 AED 與 119 支消防栓；防空避難設施可容納 106,389 人，即時感測均 PM2.5 約 30.0 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
-        "tag": "AED 29 處 · 醫院 1 家",
-        "desc": "急救醫院：澄清綜合醫院(中度級)。代表 AED 據點含 日新戲院、臺中市立圖書館中區分館 等共 29 處。"
+        "tag": "AED 26 處 · 醫院 1 家",
+        "desc": "急救醫院：澄清綜合醫院(中度級)。代表 AED 據點含 日新戲院、臺中市立圖書館中區分館 等共 26 處。"
       },
       {
         "title": "防空避難與防災公園",
-        "tag": "容納 115,677 人",
-        "desc": "防空避難設施共 390 處、總容納 115,677 人；以鄰里學校及防空避難地下室為主，並完整建置 8 里簡易疏散避難圖。"
+        "tag": "容納 106,389 人",
+        "desc": "防空避難設施共 386 處、總容納 106,389 人；以鄰里學校及防空避難地下室為主，並完整建置 8 里簡易疏散避難圖。"
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 32.2 · 事故 133",
-        "desc": "消防栓水源 277 支；115年9月交通事故 133 件（傷 91、亡 0，夜間佔 27.1%），主因為「84」。"
+        "tag": "PM2.5 30.0 · 事故 133",
+        "desc": "消防栓水源 119 支；115年9月交通事故 133 件（傷 91、亡 0，夜間佔 27.1%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 65.1,
+      "safetyScore": 62.5,
       "grade": "B",
-      "aedCount": 29,
+      "aedCount": 26,
       "hospitalCount": 1,
       "heavyHospitalCount": 0,
       "airStations": 9,
-      "avgPm25": 32.2,
-      "avgTemp": 26.7,
-      "avgHum": 74.2,
-      "shelterCount": 390,
-      "shelterCapacity": 115677,
-      "hydrantCount": 277,
+      "avgPm25": 30.0,
+      "avgTemp": 26.5,
+      "avgHum": 55.8,
+      "shelterCount": 386,
+      "shelterCapacity": 106389,
+      "hydrantCount": 119,
       "accidentCount": 133,
       "accidentDeaths": 0,
       "accidentInjuries": 91,
       "accidentNightRatio": 27.1,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 0,
       "disasterParkCapacity": 0,
       "evacMapVillages": 8
@@ -491,7 +491,7 @@ export const ISLANDS = [
     "id": "taiping",
     "num": "09",
     "name": "太平區",
-    "subtitle": "TAIPING DISTRICT · 韌性 79.7 分（A 級）",
+    "subtitle": "TAIPING DISTRICT · 韌性 80.7 分（A 級）",
     "district": "屯區生活圈",
     "category": "屯區生活圈",
     "q": 3,
@@ -499,8 +499,8 @@ export const ISLANDS = [
     "accentColor": "#4f9468",
     "deckColor": "#d7e6d2",
     "landmarkStyle": "green_park",
-    "transit": "🛡️ 安全評級 A 級（79.7 分）｜💨 PM2.5 28.4 μg/m³｜🌙 夜間事故佔比 26.7%",
-    "summary": "屬於「屯區生活圈」，綜合生活安全韌性指標 79.7 分（A 級）。設有 3 家急救責任醫院、建置 63 處公共 AED 與 1,154 支消防栓；防空避難設施可容納 334,985 人，即時感測均 PM2.5 約 28.4 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（80.7 分）｜💨 PM2.5 24.7 μg/m³｜🌙 夜間事故佔比 26.7%",
+    "summary": "屬於「屯區生活圈」，綜合生活安全韌性指標 80.7 分（A 級）。設有 3 家急救責任醫院、建置 63 處公共 AED 與 1,154 支消防栓；防空避難設施可容納 334,985 人，即時感測均 PM2.5 約 24.7 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -514,20 +514,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 28.4 · 事故 664",
-        "desc": "消防栓水源 1,154 支；115年9月交通事故 664 件（傷 470、亡 0，夜間佔 26.7%），主因為「84」。"
+        "tag": "PM2.5 24.7 · 事故 664",
+        "desc": "消防栓水源 1,154 支；115年9月交通事故 664 件（傷 470、亡 0，夜間佔 26.7%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 79.7,
+      "safetyScore": 80.7,
       "grade": "A",
       "aedCount": 63,
       "hospitalCount": 3,
       "heavyHospitalCount": 0,
-      "airStations": 67,
-      "avgPm25": 28.4,
-      "avgTemp": 27.2,
-      "avgHum": 80.1,
+      "airStations": 65,
+      "avgPm25": 24.7,
+      "avgTemp": 27.1,
+      "avgHum": 74.8,
       "shelterCount": 342,
       "shelterCapacity": 334985,
       "hydrantCount": 1154,
@@ -535,7 +535,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 470,
       "accidentNightRatio": 26.7,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 2,
       "disasterParkCapacity": 27464,
       "evacMapVillages": 38
@@ -545,7 +545,7 @@ export const ISLANDS = [
     "id": "dali",
     "num": "10",
     "name": "大里區",
-    "subtitle": "DALI DISTRICT · 韌性 77.5 分（A 級）",
+    "subtitle": "DALI DISTRICT · 韌性 77.1 分（A 級）",
     "district": "屯區生活圈",
     "category": "屯區生活圈",
     "q": 2,
@@ -553,8 +553,8 @@ export const ISLANDS = [
     "accentColor": "#468c6e",
     "deckColor": "#d9e7d6",
     "landmarkStyle": "fire_command",
-    "transit": "🛡️ 安全評級 A 級（77.5 分）｜💨 PM2.5 28.1 μg/m³｜🌙 夜間事故佔比 22.8%",
-    "summary": "屬於「屯區生活圈」，綜合生活安全韌性指標 77.5 分（A 級）。設有 1 家急救責任醫院、建置 73 處公共 AED 與 1,233 支消防栓；防空避難設施可容納 268,287 人，即時感測均 PM2.5 約 28.1 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（77.1 分）｜💨 PM2.5 28.4 μg/m³｜🌙 夜間事故佔比 22.8%",
+    "summary": "屬於「屯區生活圈」，綜合生活安全韌性指標 77.1 分（A 級）。設有 1 家急救責任醫院、建置 73 處公共 AED 與 1,233 支消防栓；防空避難設施可容納 268,287 人，即時感測均 PM2.5 約 28.4 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -568,20 +568,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 28.1 · 事故 758",
-        "desc": "消防栓水源 1,233 支；115年9月交通事故 758 件（傷 473、亡 1，夜間佔 22.8%），主因為「84」。"
+        "tag": "PM2.5 28.4 · 事故 758",
+        "desc": "消防栓水源 1,233 支；115年9月交通事故 758 件（傷 473、亡 1，夜間佔 22.8%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 77.5,
+      "safetyScore": 77.1,
       "grade": "A",
       "aedCount": 73,
       "hospitalCount": 1,
       "heavyHospitalCount": 0,
-      "airStations": 87,
-      "avgPm25": 28.1,
-      "avgTemp": 27.2,
-      "avgHum": 85.1,
+      "airStations": 68,
+      "avgPm25": 28.4,
+      "avgTemp": 26.3,
+      "avgHum": 78.5,
       "shelterCount": 447,
       "shelterCapacity": 268287,
       "hydrantCount": 1233,
@@ -589,7 +589,7 @@ export const ISLANDS = [
       "accidentDeaths": 1,
       "accidentInjuries": 473,
       "accidentNightRatio": 22.8,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 1,
       "disasterParkCapacity": 19948,
       "evacMapVillages": 27
@@ -599,7 +599,7 @@ export const ISLANDS = [
     "id": "wuri",
     "num": "11",
     "name": "烏日區",
-    "subtitle": "WURI DISTRICT · 韌性 72.0 分（A 級）",
+    "subtitle": "WURI DISTRICT · 韌性 71.9 分（A 級）",
     "district": "屯區生活圈",
     "category": "屯區生活圈",
     "q": 0,
@@ -607,8 +607,8 @@ export const ISLANDS = [
     "accentColor": "#5d9964",
     "deckColor": "#dce8d2",
     "landmarkStyle": "civic_core",
-    "transit": "🛡️ 安全評級 A 級（72.0 分）｜💨 PM2.5 29.4 μg/m³｜🌙 夜間事故佔比 21.6%",
-    "summary": "屬於「屯區生活圈」，綜合生活安全韌性指標 72.0 分（A 級）。設有 1 家急救責任醫院、建置 45 處公共 AED 與 968 支消防栓；防空避難設施可容納 110,231 人，即時感測均 PM2.5 約 29.4 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（71.9 分）｜💨 PM2.5 28.9 μg/m³｜🌙 夜間事故佔比 21.6%",
+    "summary": "屬於「屯區生活圈」，綜合生活安全韌性指標 71.9 分（A 級）。設有 1 家急救責任醫院、建置 45 處公共 AED 與 968 支消防栓；防空避難設施可容納 110,231 人，即時感測均 PM2.5 約 28.9 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -622,20 +622,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 29.4 · 事故 385",
-        "desc": "消防栓水源 968 支；115年9月交通事故 385 件（傷 193、亡 0，夜間佔 21.6%），主因為「7」。"
+        "tag": "PM2.5 28.9 · 事故 385",
+        "desc": "消防栓水源 968 支；115年9月交通事故 385 件（傷 193、亡 0，夜間佔 21.6%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 72.0,
+      "safetyScore": 71.9,
       "grade": "A",
       "aedCount": 45,
       "hospitalCount": 1,
       "heavyHospitalCount": 0,
       "airStations": 28,
-      "avgPm25": 29.4,
+      "avgPm25": 28.9,
       "avgTemp": 27.3,
-      "avgHum": 76.0,
+      "avgHum": 42.9,
       "shelterCount": 119,
       "shelterCapacity": 110231,
       "hydrantCount": 968,
@@ -643,7 +643,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 193,
       "accidentNightRatio": 21.6,
-      "topCause": "7",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 2,
       "disasterParkCapacity": 8086,
       "evacMapVillages": 16
@@ -653,7 +653,7 @@ export const ISLANDS = [
     "id": "wufeng",
     "num": "12",
     "name": "霧峰區",
-    "subtitle": "WUFENG DISTRICT · 韌性 72.4 分（A 級）",
+    "subtitle": "WUFENG DISTRICT · 韌性 72.3 分（A 級）",
     "district": "屯區生活圈",
     "category": "屯區生活圈",
     "q": 1,
@@ -661,8 +661,8 @@ export const ISLANDS = [
     "accentColor": "#55945c",
     "deckColor": "#d5e6cc",
     "landmarkStyle": "green_park",
-    "transit": "🛡️ 安全評級 A 級（72.4 分）｜💨 PM2.5 22.0 μg/m³｜🌙 夜間事故佔比 23.6%",
-    "summary": "屬於「屯區生活圈」，綜合生活安全韌性指標 72.4 分（A 級）。設有 1 家急救責任醫院、建置 49 處公共 AED 與 519 支消防栓；防空避難設施可容納 68,286 人，即時感測均 PM2.5 約 22.0 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（72.3 分）｜💨 PM2.5 21.7 μg/m³｜🌙 夜間事故佔比 23.6%",
+    "summary": "屬於「屯區生活圈」，綜合生活安全韌性指標 72.3 分（A 級）。設有 1 家急救責任醫院、建置 49 處公共 AED 與 519 支消防栓；防空避難設施可容納 68,286 人，即時感測均 PM2.5 約 21.7 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -676,20 +676,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 22.0 · 事故 347",
-        "desc": "消防栓水源 519 支；115年9月交通事故 347 件（傷 240、亡 0，夜間佔 23.6%），主因為「84」。"
+        "tag": "PM2.5 21.7 · 事故 347",
+        "desc": "消防栓水源 519 支；115年9月交通事故 347 件（傷 240、亡 0，夜間佔 23.6%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 72.4,
+      "safetyScore": 72.3,
       "grade": "A",
       "aedCount": 49,
       "hospitalCount": 1,
       "heavyHospitalCount": 0,
       "airStations": 34,
-      "avgPm25": 22.0,
+      "avgPm25": 21.7,
       "avgTemp": 27.1,
-      "avgHum": 64.7,
+      "avgHum": 74.6,
       "shelterCount": 89,
       "shelterCapacity": 68286,
       "hydrantCount": 519,
@@ -697,7 +697,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 240,
       "accidentNightRatio": 23.6,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 0,
       "disasterParkCapacity": 0,
       "evacMapVillages": 20
@@ -707,7 +707,7 @@ export const ISLANDS = [
     "id": "fengyuan",
     "num": "13",
     "name": "豐原區",
-    "subtitle": "FENGYUAN DISTRICT · 韌性 80.4 分（A 級）",
+    "subtitle": "FENGYUAN DISTRICT · 韌性 80.6 分（A 級）",
     "district": "山線聚落",
     "category": "山線聚落",
     "q": 1,
@@ -715,8 +715,8 @@ export const ISLANDS = [
     "accentColor": "#5d8e58",
     "deckColor": "#dae6d0",
     "landmarkStyle": "medical_hub",
-    "transit": "🛡️ 安全評級 A 級（80.4 分）｜💨 PM2.5 18.4 μg/m³｜🌙 夜間事故佔比 24.1%",
-    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 80.4 分（A 級）。設有 1 家急救責任醫院、建置 67 處公共 AED 與 1,377 支消防栓；防空避難設施可容納 190,187 人，即時感測均 PM2.5 約 18.4 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（80.6 分）｜💨 PM2.5 17.5 μg/m³｜🌙 夜間事故佔比 24.1%",
+    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 80.6 分（A 級）。設有 1 家急救責任醫院、建置 67 處公共 AED 與 1,377 支消防栓；防空避難設施可容納 190,187 人，即時感測均 PM2.5 約 17.5 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -730,20 +730,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 18.4 · 事故 522",
-        "desc": "消防栓水源 1,377 支；115年9月交通事故 522 件（傷 321、亡 0，夜間佔 24.1%），主因為「84」。"
+        "tag": "PM2.5 17.5 · 事故 522",
+        "desc": "消防栓水源 1,377 支；115年9月交通事故 522 件（傷 321、亡 0，夜間佔 24.1%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 80.4,
+      "safetyScore": 80.6,
       "grade": "A",
       "aedCount": 67,
       "hospitalCount": 1,
       "heavyHospitalCount": 0,
       "airStations": 42,
-      "avgPm25": 18.4,
-      "avgTemp": 27.2,
-      "avgHum": 87.6,
+      "avgPm25": 17.5,
+      "avgTemp": 27.3,
+      "avgHum": 62.4,
       "shelterCount": 1035,
       "shelterCapacity": 190187,
       "hydrantCount": 1377,
@@ -751,7 +751,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 321,
       "accidentNightRatio": 24.1,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 2,
       "disasterParkCapacity": 60900,
       "evacMapVillages": 35
@@ -761,7 +761,7 @@ export const ISLANDS = [
     "id": "tanzi",
     "num": "14",
     "name": "潭子區",
-    "subtitle": "TANZI DISTRICT · 韌性 77.7 分（A 級）",
+    "subtitle": "TANZI DISTRICT · 韌性 77.6 分（A 級）",
     "district": "山線聚落",
     "category": "山線聚落",
     "q": 1,
@@ -769,8 +769,8 @@ export const ISLANDS = [
     "accentColor": "#4f8d72",
     "deckColor": "#d8e8df",
     "landmarkStyle": "medical_hub",
-    "transit": "🛡️ 安全評級 A 級（77.7 分）｜💨 PM2.5 20.7 μg/m³｜🌙 夜間事故佔比 22.9%",
-    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 77.7 分（A 級）。設有 1 家急救責任醫院（含重度級 1 家）、建置 46 處公共 AED 與 846 支消防栓；防空避難設施可容納 152,298 人，即時感測均 PM2.5 約 20.7 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（77.6 分）｜💨 PM2.5 20.5 μg/m³｜🌙 夜間事故佔比 22.9%",
+    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 77.6 分（A 級）。設有 1 家急救責任醫院（含重度級 1 家）、建置 46 處公共 AED 與 846 支消防栓；防空避難設施可容納 152,298 人，即時感測均 PM2.5 約 20.5 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -784,20 +784,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 20.7 · 事故 367",
-        "desc": "消防栓水源 846 支；115年9月交通事故 367 件（傷 242、亡 0，夜間佔 22.9%），主因為「84」。"
+        "tag": "PM2.5 20.5 · 事故 367",
+        "desc": "消防栓水源 846 支；115年9月交通事故 367 件（傷 242、亡 0，夜間佔 22.9%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 77.7,
+      "safetyScore": 77.6,
       "grade": "A",
       "aedCount": 46,
       "hospitalCount": 1,
       "heavyHospitalCount": 1,
       "airStations": 52,
-      "avgPm25": 20.7,
-      "avgTemp": 26.8,
-      "avgHum": 75.2,
+      "avgPm25": 20.5,
+      "avgTemp": 26.7,
+      "avgHum": 79.5,
       "shelterCount": 181,
       "shelterCapacity": 152298,
       "hydrantCount": 846,
@@ -805,7 +805,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 242,
       "accidentNightRatio": 22.9,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 2,
       "disasterParkCapacity": 11418,
       "evacMapVillages": 16
@@ -815,7 +815,7 @@ export const ISLANDS = [
     "id": "daya",
     "num": "15",
     "name": "大雅區",
-    "subtitle": "DAYA DISTRICT · 韌性 73.2 分（A 級）",
+    "subtitle": "DAYA DISTRICT · 韌性 73.4 分（A 級）",
     "district": "山線聚落",
     "category": "山線聚落",
     "q": 0,
@@ -823,8 +823,8 @@ export const ISLANDS = [
     "accentColor": "#7a8f5c",
     "deckColor": "#e3e7d5",
     "landmarkStyle": "fire_command",
-    "transit": "🛡️ 安全評級 A 級（73.2 分）｜💨 PM2.5 23.7 μg/m³｜🌙 夜間事故佔比 25.1%",
-    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 73.2 分（A 級）。設有 1 家急救責任醫院、建置 44 處公共 AED 與 778 支消防栓；防空避難設施可容納 110,264 人，即時感測均 PM2.5 約 23.7 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（73.4 分）｜💨 PM2.5 22.7 μg/m³｜🌙 夜間事故佔比 25.1%",
+    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 73.4 分（A 級）。設有 1 家急救責任醫院、建置 44 處公共 AED 與 778 支消防栓；防空避難設施可容納 110,264 人，即時感測均 PM2.5 約 22.7 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -838,20 +838,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 23.7 · 事故 370",
-        "desc": "消防栓水源 778 支；115年9月交通事故 370 件（傷 232、亡 0，夜間佔 25.1%），主因為「84」。"
+        "tag": "PM2.5 22.7 · 事故 370",
+        "desc": "消防栓水源 778 支；115年9月交通事故 370 件（傷 232、亡 0，夜間佔 25.1%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 73.2,
+      "safetyScore": 73.4,
       "grade": "A",
       "aedCount": 44,
       "hospitalCount": 1,
       "heavyHospitalCount": 0,
       "airStations": 26,
-      "avgPm25": 23.7,
-      "avgTemp": 26.2,
-      "avgHum": 62.0,
+      "avgPm25": 22.7,
+      "avgTemp": 27.0,
+      "avgHum": 35.1,
       "shelterCount": 128,
       "shelterCapacity": 110264,
       "hydrantCount": 778,
@@ -859,7 +859,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 232,
       "accidentNightRatio": 25.1,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 1,
       "disasterParkCapacity": 5835,
       "evacMapVillages": 15
@@ -869,7 +869,7 @@ export const ISLANDS = [
     "id": "shengang",
     "num": "16",
     "name": "神岡區",
-    "subtitle": "SHENGANG DISTRICT · 韌性 64.6 分（B 級）",
+    "subtitle": "SHENGANG DISTRICT · 韌性 64.5 分（B 級）",
     "district": "山線聚落",
     "category": "山線聚落",
     "q": 0,
@@ -877,8 +877,8 @@ export const ISLANDS = [
     "accentColor": "#769454",
     "deckColor": "#e2e7d2",
     "landmarkStyle": "fire_command",
-    "transit": "🛡️ 安全評級 B 級（64.6 分）｜💨 PM2.5 22.2 μg/m³｜🌙 夜間事故佔比 21.6%",
-    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 64.6 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 25 處公共 AED 與 727 支消防栓；防空避難設施可容納 31,462 人，即時感測均 PM2.5 約 22.2 μg/m³。",
+    "transit": "🛡️ 安全評級 B 級（64.5 分）｜💨 PM2.5 22.0 μg/m³｜🌙 夜間事故佔比 21.6%",
+    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 64.5 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 25 處公共 AED 與 727 支消防栓；防空避難設施可容納 31,462 人，即時感測均 PM2.5 約 22.0 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -892,20 +892,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 22.2 · 事故 232",
-        "desc": "消防栓水源 727 支；115年9月交通事故 232 件（傷 144、亡 0，夜間佔 21.6%），主因為「84」。"
+        "tag": "PM2.5 22.0 · 事故 232",
+        "desc": "消防栓水源 727 支；115年9月交通事故 232 件（傷 144、亡 0，夜間佔 21.6%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 64.6,
+      "safetyScore": 64.5,
       "grade": "B",
       "aedCount": 25,
       "hospitalCount": 0,
       "heavyHospitalCount": 0,
       "airStations": 57,
-      "avgPm25": 22.2,
-      "avgTemp": 26.5,
-      "avgHum": 66.2,
+      "avgPm25": 22.0,
+      "avgTemp": 26.9,
+      "avgHum": 69.2,
       "shelterCount": 55,
       "shelterCapacity": 31462,
       "hydrantCount": 727,
@@ -913,7 +913,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 144,
       "accidentNightRatio": 21.6,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 1,
       "disasterParkCapacity": 5856,
       "evacMapVillages": 16
@@ -931,8 +931,8 @@ export const ISLANDS = [
     "accentColor": "#6a9650",
     "deckColor": "#dde7cf",
     "landmarkStyle": "green_park",
-    "transit": "🛡️ 安全評級 B 級（64.9 分）｜💨 PM2.5 19.5 μg/m³｜🌙 夜間事故佔比 23.7%",
-    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 64.9 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 42 處公共 AED 與 441 支消防栓；防空避難設施可容納 10,805 人，即時感測均 PM2.5 約 19.5 μg/m³。",
+    "transit": "🛡️ 安全評級 B 級（64.9 分）｜💨 PM2.5 19.1 μg/m³｜🌙 夜間事故佔比 23.7%",
+    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 64.9 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 42 處公共 AED 與 441 支消防栓；防空避難設施可容納 10,805 人，即時感測均 PM2.5 約 19.1 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -946,8 +946,8 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 19.5 · 事故 156",
-        "desc": "消防栓水源 441 支；115年9月交通事故 156 件（傷 90、亡 0，夜間佔 23.7%），主因為「84」。"
+        "tag": "PM2.5 19.1 · 事故 156",
+        "desc": "消防栓水源 441 支；115年9月交通事故 156 件（傷 90、亡 0，夜間佔 23.7%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
@@ -957,9 +957,9 @@ export const ISLANDS = [
       "hospitalCount": 0,
       "heavyHospitalCount": 0,
       "airStations": 35,
-      "avgPm25": 19.5,
-      "avgTemp": 26.1,
-      "avgHum": 75.9,
+      "avgPm25": 19.1,
+      "avgTemp": 26.2,
+      "avgHum": 74.8,
       "shelterCount": 22,
       "shelterCapacity": 10805,
       "hydrantCount": 441,
@@ -967,7 +967,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 90,
       "accidentNightRatio": 23.7,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 0,
       "disasterParkCapacity": 0,
       "evacMapVillages": 18
@@ -977,7 +977,7 @@ export const ISLANDS = [
     "id": "dongshi",
     "num": "18",
     "name": "東勢區",
-    "subtitle": "DONGSHI DISTRICT · 韌性 71.9 分（A 級）",
+    "subtitle": "DONGSHI DISTRICT · 韌性 72.0 分（A 級）",
     "district": "山線聚落",
     "category": "山線聚落",
     "q": 3,
@@ -985,8 +985,8 @@ export const ISLANDS = [
     "accentColor": "#4d8a55",
     "deckColor": "#cfe3c6",
     "landmarkStyle": "mountain_rescue",
-    "transit": "🛡️ 安全評級 A 級（71.9 分）｜💨 PM2.5 13.3 μg/m³｜🌙 夜間事故佔比 16.9%",
-    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 71.9 分（A 級）。設有 1 家急救責任醫院、建置 37 處公共 AED 與 300 支消防栓；防空避難設施可容納 20,032 人，即時感測均 PM2.5 約 13.3 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（72.0 分）｜💨 PM2.5 13.0 μg/m³｜🌙 夜間事故佔比 16.9%",
+    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 72.0 分（A 級）。設有 1 家急救責任醫院、建置 37 處公共 AED 與 300 支消防栓；防空避難設施可容納 20,032 人，即時感測均 PM2.5 約 13.0 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -1000,20 +1000,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 13.3 · 事故 83",
-        "desc": "消防栓水源 300 支；115年9月交通事故 83 件（傷 49、亡 0，夜間佔 16.9%），主因為「84」。"
+        "tag": "PM2.5 13.0 · 事故 83",
+        "desc": "消防栓水源 300 支；115年9月交通事故 83 件（傷 49、亡 0，夜間佔 16.9%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 71.9,
+      "safetyScore": 72.0,
       "grade": "A",
       "aedCount": 37,
       "hospitalCount": 1,
       "heavyHospitalCount": 0,
       "airStations": 25,
-      "avgPm25": 13.3,
-      "avgTemp": 26.3,
-      "avgHum": 80.7,
+      "avgPm25": 13.0,
+      "avgTemp": 26.6,
+      "avgHum": 91.0,
       "shelterCount": 34,
       "shelterCapacity": 20032,
       "hydrantCount": 300,
@@ -1021,7 +1021,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 49,
       "accidentNightRatio": 16.9,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 2,
       "disasterParkCapacity": 36432,
       "evacMapVillages": 25
@@ -1055,7 +1055,7 @@ export const ISLANDS = [
       {
         "title": "消防水源・空品・交通風險",
         "tag": "PM2.5 12.6 · 事故 44",
-        "desc": "消防栓水源 173 支；115年9月交通事故 44 件（傷 23、亡 0，夜間佔 18.2%），主因為「84」。"
+        "desc": "消防栓水源 173 支；115年9月交通事故 44 件（傷 23、亡 0，夜間佔 18.2%），主因為「未依規定讓車」。"
       }
     ],
     "metrics": {
@@ -1066,8 +1066,8 @@ export const ISLANDS = [
       "heavyHospitalCount": 0,
       "airStations": 15,
       "avgPm25": 12.6,
-      "avgTemp": 26.7,
-      "avgHum": 77.3,
+      "avgTemp": 26.6,
+      "avgHum": 53.2,
       "shelterCount": 10,
       "shelterCapacity": 2880,
       "hydrantCount": 173,
@@ -1075,7 +1075,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 23,
       "accidentNightRatio": 18.2,
-      "topCause": "84",
+      "topCause": "未依規定讓車",
       "disasterParkCount": 1,
       "disasterParkCapacity": 14643,
       "evacMapVillages": 13
@@ -1085,7 +1085,7 @@ export const ISLANDS = [
     "id": "shigang",
     "num": "20",
     "name": "石岡區",
-    "subtitle": "SHIGANG DISTRICT · 韌性 57.8 分（C 級）",
+    "subtitle": "SHIGANG DISTRICT · 韌性 57.7 分（C 級）",
     "district": "山線聚落",
     "category": "山線聚落",
     "q": 2,
@@ -1093,8 +1093,8 @@ export const ISLANDS = [
     "accentColor": "#63965b",
     "deckColor": "#d6e6cc",
     "landmarkStyle": "mountain_rescue",
-    "transit": "🛡️ 安全評級 C 級（57.8 分）｜💨 PM2.5 16.1 μg/m³｜🌙 夜間事故佔比 23.3%",
-    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 57.8 分（C 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 15 處公共 AED 與 99 支消防栓；防空避難設施可容納 1,553 人，即時感測均 PM2.5 約 16.1 μg/m³。",
+    "transit": "🛡️ 安全評級 C 級（57.7 分）｜💨 PM2.5 16.2 μg/m³｜🌙 夜間事故佔比 23.3%",
+    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 57.7 分（C 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 15 處公共 AED 與 99 支消防栓；防空避難設施可容納 1,553 人，即時感測均 PM2.5 約 16.2 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -1108,20 +1108,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 16.1 · 事故 30",
-        "desc": "消防栓水源 99 支；115年9月交通事故 30 件（傷 11、亡 0，夜間佔 23.3%），主因為「84」。"
+        "tag": "PM2.5 16.2 · 事故 30",
+        "desc": "消防栓水源 99 支；115年9月交通事故 30 件（傷 11、亡 0，夜間佔 23.3%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 57.8,
+      "safetyScore": 57.7,
       "grade": "C",
       "aedCount": 15,
       "hospitalCount": 0,
       "heavyHospitalCount": 0,
       "airStations": 10,
-      "avgPm25": 16.1,
-      "avgTemp": 26.5,
-      "avgHum": 58.9,
+      "avgPm25": 16.2,
+      "avgTemp": 26.4,
+      "avgHum": 88.8,
       "shelterCount": 2,
       "shelterCapacity": 1553,
       "hydrantCount": 99,
@@ -1129,7 +1129,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 11,
       "accidentNightRatio": 23.3,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 1,
       "disasterParkCapacity": 24750,
       "evacMapVillages": 10
@@ -1147,8 +1147,8 @@ export const ISLANDS = [
     "accentColor": "#3d7a4f",
     "deckColor": "#c7dec0",
     "landmarkStyle": "mountain_rescue",
-    "transit": "🛡️ 安全評級 B 級（58.6 分）｜💨 PM2.5 12.2 μg/m³｜🌙 夜間事故佔比 9.5%",
-    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 58.6 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 61 處公共 AED 與 37 支消防栓；防空避難設施可容納 1,011 人，即時感測均 PM2.5 約 12.2 μg/m³。",
+    "transit": "🛡️ 安全評級 B 級（58.6 分）｜💨 PM2.5 12.1 μg/m³｜🌙 夜間事故佔比 9.5%",
+    "summary": "屬於「山線聚落」，綜合生活安全韌性指標 58.6 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 61 處公共 AED 與 37 支消防栓；防空避難設施可容納 1,011 人，即時感測均 PM2.5 約 12.1 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -1162,8 +1162,8 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 12.2 · 事故 21",
-        "desc": "消防栓水源 37 支；115年9月交通事故 21 件（傷 9、亡 0，夜間佔 9.5%），主因為「59」。"
+        "tag": "PM2.5 12.1 · 事故 21",
+        "desc": "消防栓水源 37 支；115年9月交通事故 21 件（傷 9、亡 0，夜間佔 9.5%），主因為「轉彎或變換車道未依規定」。"
       }
     ],
     "metrics": {
@@ -1173,9 +1173,9 @@ export const ISLANDS = [
       "hospitalCount": 0,
       "heavyHospitalCount": 0,
       "airStations": 7,
-      "avgPm25": 12.2,
+      "avgPm25": 12.1,
       "avgTemp": 25.8,
-      "avgHum": 82.8,
+      "avgHum": 94.8,
       "shelterCount": 9,
       "shelterCapacity": 1011,
       "hydrantCount": 37,
@@ -1183,7 +1183,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 9,
       "accidentNightRatio": 9.5,
-      "topCause": "59",
+      "topCause": "轉彎或變換車道未依規定",
       "disasterParkCount": 0,
       "disasterParkCapacity": 0,
       "evacMapVillages": 8
@@ -1193,7 +1193,7 @@ export const ISLANDS = [
     "id": "shalu",
     "num": "22",
     "name": "沙鹿區",
-    "subtitle": "SHALU DISTRICT · 韌性 77.3 分（A 級）",
+    "subtitle": "SHALU DISTRICT · 韌性 77.4 分（A 級）",
     "district": "海線廊道",
     "category": "海線廊道",
     "q": -1,
@@ -1201,8 +1201,8 @@ export const ISLANDS = [
     "accentColor": "#3b88b8",
     "deckColor": "#dde8f0",
     "landmarkStyle": "medical_hub",
-    "transit": "🛡️ 安全評級 A 級（77.3 分）｜💨 PM2.5 23.0 μg/m³｜🌙 夜間事故佔比 28.5%",
-    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 77.3 分（A 級）。設有 1 家急救責任醫院（含重度級 1 家）、建置 43 處公共 AED 與 1,095 支消防栓；防空避難設施可容納 147,827 人，即時感測均 PM2.5 約 23.0 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（77.4 分）｜💨 PM2.5 22.1 μg/m³｜🌙 夜間事故佔比 28.5%",
+    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 77.4 分（A 級）。設有 1 家急救責任醫院（含重度級 1 家）、建置 43 處公共 AED 與 1,095 支消防栓；防空避難設施可容納 147,827 人，即時感測均 PM2.5 約 22.1 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -1216,20 +1216,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 23.0 · 事故 445",
-        "desc": "消防栓水源 1,095 支；115年9月交通事故 445 件（傷 253、亡 0，夜間佔 28.5%），主因為「7」。"
+        "tag": "PM2.5 22.1 · 事故 445",
+        "desc": "消防栓水源 1,095 支；115年9月交通事故 445 件（傷 253、亡 0，夜間佔 28.5%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 77.3,
+      "safetyScore": 77.4,
       "grade": "A",
       "aedCount": 43,
       "hospitalCount": 1,
       "heavyHospitalCount": 1,
-      "airStations": 35,
-      "avgPm25": 23.0,
-      "avgTemp": 26.2,
-      "avgHum": 62.9,
+      "airStations": 56,
+      "avgPm25": 22.1,
+      "avgTemp": 29.0,
+      "avgHum": 75.4,
       "shelterCount": 304,
       "shelterCapacity": 147827,
       "hydrantCount": 1095,
@@ -1237,7 +1237,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 253,
       "accidentNightRatio": 28.5,
-      "topCause": "7",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 3,
       "disasterParkCapacity": 23426,
       "evacMapVillages": 21
@@ -1255,8 +1255,8 @@ export const ISLANDS = [
     "accentColor": "#2c8da8",
     "deckColor": "#d9eaec",
     "landmarkStyle": "port_wind",
-    "transit": "🛡️ 安全評級 A 級（72.5 分）｜💨 PM2.5 21.7 μg/m³｜🌙 夜間事故佔比 23.1%",
-    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 72.5 分（A 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 57 處公共 AED 與 785 支消防栓；防空避難設施可容納 177,083 人，即時感測均 PM2.5 約 21.7 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（72.5 分）｜💨 PM2.5 21.1 μg/m³｜🌙 夜間事故佔比 23.1%",
+    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 72.5 分（A 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 57 處公共 AED 與 785 支消防栓；防空避難設施可容納 177,083 人，即時感測均 PM2.5 約 21.1 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -1270,8 +1270,8 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 21.7 · 事故 277",
-        "desc": "消防栓水源 785 支；115年9月交通事故 277 件（傷 179、亡 1，夜間佔 23.1%），主因為「84」。"
+        "tag": "PM2.5 21.1 · 事故 277",
+        "desc": "消防栓水源 785 支；115年9月交通事故 277 件（傷 179、亡 1，夜間佔 23.1%），主因為「左轉彎未依規定」。"
       }
     ],
     "metrics": {
@@ -1280,10 +1280,10 @@ export const ISLANDS = [
       "aedCount": 57,
       "hospitalCount": 0,
       "heavyHospitalCount": 0,
-      "airStations": 36,
-      "avgPm25": 21.7,
-      "avgTemp": 25.2,
-      "avgHum": 77.0,
+      "airStations": 37,
+      "avgPm25": 21.1,
+      "avgTemp": 26.8,
+      "avgHum": 80.9,
       "shelterCount": 169,
       "shelterCapacity": 177083,
       "hydrantCount": 785,
@@ -1291,7 +1291,7 @@ export const ISLANDS = [
       "accidentDeaths": 1,
       "accidentInjuries": 179,
       "accidentNightRatio": 23.1,
-      "topCause": "84",
+      "topCause": "左轉彎未依規定",
       "disasterParkCount": 0,
       "disasterParkCapacity": 0,
       "evacMapVillages": 32
@@ -1301,7 +1301,7 @@ export const ISLANDS = [
     "id": "dajia",
     "num": "24",
     "name": "大甲區",
-    "subtitle": "DAJIA DISTRICT · 韌性 77.1 分（A 級）",
+    "subtitle": "DAJIA DISTRICT · 韌性 77.9 分（A 級）",
     "district": "海線廊道",
     "category": "海線廊道",
     "q": 0,
@@ -1309,8 +1309,8 @@ export const ISLANDS = [
     "accentColor": "#3386b8",
     "deckColor": "#dce8ef",
     "landmarkStyle": "medical_hub",
-    "transit": "🛡️ 安全評級 A 級（77.1 分）｜💨 PM2.5 25.5 μg/m³｜🌙 夜間事故佔比 22.6%",
-    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 77.1 分（A 級）。設有 2 家急救責任醫院（含重度級 1 家）、建置 47 處公共 AED 與 873 支消防栓；防空避難設施可容納 143,466 人，即時感測均 PM2.5 約 25.5 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（77.9 分）｜💨 PM2.5 22.6 μg/m³｜🌙 夜間事故佔比 22.6%",
+    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 77.9 分（A 級）。設有 2 家急救責任醫院（含重度級 1 家）、建置 47 處公共 AED 與 873 支消防栓；防空避難設施可容納 143,466 人，即時感測均 PM2.5 約 22.6 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -1324,20 +1324,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 25.5 · 事故 252",
-        "desc": "消防栓水源 873 支；115年9月交通事故 252 件（傷 130、亡 0，夜間佔 22.6%），主因為「84」。"
+        "tag": "PM2.5 22.6 · 事故 252",
+        "desc": "消防栓水源 873 支；115年9月交通事故 252 件（傷 130、亡 0，夜間佔 22.6%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
-      "safetyScore": 77.1,
+      "safetyScore": 77.9,
       "grade": "A",
       "aedCount": 47,
       "hospitalCount": 2,
       "heavyHospitalCount": 1,
       "airStations": 61,
-      "avgPm25": 25.5,
-      "avgTemp": 24.9,
-      "avgHum": 60.0,
+      "avgPm25": 22.6,
+      "avgTemp": 26.8,
+      "avgHum": 52.8,
       "shelterCount": 224,
       "shelterCapacity": 143466,
       "hydrantCount": 873,
@@ -1345,7 +1345,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 130,
       "accidentNightRatio": 22.6,
-      "topCause": "84",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 2,
       "disasterParkCapacity": 8644,
       "evacMapVillages": 29
@@ -1363,8 +1363,8 @@ export const ISLANDS = [
     "accentColor": "#2581a6",
     "deckColor": "#d6e6ed",
     "landmarkStyle": "port_wind",
-    "transit": "🛡️ 安全評級 A 級（75.0 分）｜💨 PM2.5 20.5 μg/m³｜🌙 夜間事故佔比 19.9%",
-    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 75.0 分（A 級）。設有 1 家急救責任醫院（含重度級 1 家）、建置 36 處公共 AED 與 659 支消防栓；防空避難設施可容納 103,694 人，即時感測均 PM2.5 約 20.5 μg/m³。",
+    "transit": "🛡️ 安全評級 A 級（75.0 分）｜💨 PM2.5 20.1 μg/m³｜🌙 夜間事故佔比 19.9%",
+    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 75.0 分（A 級）。設有 1 家急救責任醫院（含重度級 1 家）、建置 36 處公共 AED 與 659 支消防栓；防空避難設施可容納 103,694 人，即時感測均 PM2.5 約 20.1 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -1378,8 +1378,8 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 20.5 · 事故 246",
-        "desc": "消防栓水源 659 支；115年9月交通事故 246 件（傷 154、亡 0，夜間佔 19.9%），主因為「7」。"
+        "tag": "PM2.5 20.1 · 事故 246",
+        "desc": "消防栓水源 659 支；115年9月交通事故 246 件（傷 154、亡 0，夜間佔 19.9%），主因為「變換車道或方向不當」。"
       }
     ],
     "metrics": {
@@ -1388,10 +1388,10 @@ export const ISLANDS = [
       "aedCount": 36,
       "hospitalCount": 1,
       "heavyHospitalCount": 1,
-      "airStations": 106,
-      "avgPm25": 20.5,
-      "avgTemp": 24.8,
-      "avgHum": 66.6,
+      "airStations": 107,
+      "avgPm25": 20.1,
+      "avgTemp": 27.0,
+      "avgHum": 72.9,
       "shelterCount": 330,
       "shelterCapacity": 103694,
       "hydrantCount": 659,
@@ -1399,7 +1399,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 154,
       "accidentNightRatio": 19.9,
-      "topCause": "7",
+      "topCause": "變換車道或方向不當",
       "disasterParkCount": 2,
       "disasterParkCapacity": 11878,
       "evacMapVillages": 14
@@ -1409,7 +1409,7 @@ export const ISLANDS = [
     "id": "longjing",
     "num": "26",
     "name": "龍井區",
-    "subtitle": "LONGJING DISTRICT · 韌性 67.1 分（B 級）",
+    "subtitle": "LONGJING DISTRICT · 韌性 67.2 分（B 級）",
     "district": "海線廊道",
     "category": "海線廊道",
     "q": -2,
@@ -1417,8 +1417,8 @@ export const ISLANDS = [
     "accentColor": "#3c94a1",
     "deckColor": "#dceaea",
     "landmarkStyle": "port_wind",
-    "transit": "🛡️ 安全評級 B 級（67.1 分）｜💨 PM2.5 21.5 μg/m³｜🌙 夜間事故佔比 23.6%",
-    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 67.1 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 37 處公共 AED 與 597 支消防栓；防空避難設施可容納 46,474 人，即時感測均 PM2.5 約 21.5 μg/m³。",
+    "transit": "🛡️ 安全評級 B 級（67.2 分）｜💨 PM2.5 20.6 μg/m³｜🌙 夜間事故佔比 23.6%",
+    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 67.2 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 37 處公共 AED 與 597 支消防栓；防空避難設施可容納 46,474 人，即時感測均 PM2.5 約 20.6 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -1432,20 +1432,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 21.5 · 事故 271",
-        "desc": "消防栓水源 597 支；115年9月交通事故 271 件（傷 172、亡 1，夜間佔 23.6%），主因為「84」。"
+        "tag": "PM2.5 20.6 · 事故 271",
+        "desc": "消防栓水源 597 支；115年9月交通事故 271 件（傷 172、亡 1，夜間佔 23.6%），主因為「左轉彎未依規定」。"
       }
     ],
     "metrics": {
-      "safetyScore": 67.1,
+      "safetyScore": 67.2,
       "grade": "B",
       "aedCount": 37,
       "hospitalCount": 0,
       "heavyHospitalCount": 0,
-      "airStations": 54,
-      "avgPm25": 21.5,
-      "avgTemp": 25.7,
-      "avgHum": 61.8,
+      "airStations": 52,
+      "avgPm25": 20.6,
+      "avgTemp": 27.0,
+      "avgHum": 60.1,
       "shelterCount": 97,
       "shelterCapacity": 46474,
       "hydrantCount": 597,
@@ -1453,7 +1453,7 @@ export const ISLANDS = [
       "accidentDeaths": 1,
       "accidentInjuries": 172,
       "accidentNightRatio": 23.6,
-      "topCause": "84",
+      "topCause": "左轉彎未依規定",
       "disasterParkCount": 1,
       "disasterParkCapacity": 5334,
       "evacMapVillages": 16
@@ -1463,7 +1463,7 @@ export const ISLANDS = [
     "id": "dadu",
     "num": "27",
     "name": "大肚區",
-    "subtitle": "DADU DISTRICT · 韌性 65.3 分（B 級）",
+    "subtitle": "DADU DISTRICT · 韌性 66.0 分（B 級）",
     "district": "海線廊道",
     "category": "海線廊道",
     "q": -2,
@@ -1471,8 +1471,8 @@ export const ISLANDS = [
     "accentColor": "#4e929e",
     "deckColor": "#dfe9ea",
     "landmarkStyle": "fire_command",
-    "transit": "🛡️ 安全評級 B 級（65.3 分）｜💨 PM2.5 26.7 μg/m³｜🌙 夜間事故佔比 26.0%",
-    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 65.3 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 46 處公共 AED 與 447 支消防栓；防空避難設施可容納 26,819 人，即時感測均 PM2.5 約 26.7 μg/m³。",
+    "transit": "🛡️ 安全評級 B 級（66.0 分）｜💨 PM2.5 24.0 μg/m³｜🌙 夜間事故佔比 26.0%",
+    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 66.0 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 46 處公共 AED 與 447 支消防栓；防空避難設施可容納 26,819 人，即時感測均 PM2.5 約 24.0 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -1486,20 +1486,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 26.7 · 事故 154",
-        "desc": "消防栓水源 447 支；115年9月交通事故 154 件（傷 109、亡 0，夜間佔 26.0%），主因為「84」。"
+        "tag": "PM2.5 24.0 · 事故 154",
+        "desc": "消防栓水源 447 支；115年9月交通事故 154 件（傷 109、亡 0，夜間佔 26.0%），主因為「轉彎或變換車道未依規定」。"
       }
     ],
     "metrics": {
-      "safetyScore": 65.3,
+      "safetyScore": 66.0,
       "grade": "B",
       "aedCount": 46,
       "hospitalCount": 0,
       "heavyHospitalCount": 0,
       "airStations": 29,
-      "avgPm25": 26.7,
-      "avgTemp": 25.9,
-      "avgHum": 67.8,
+      "avgPm25": 24.0,
+      "avgTemp": 26.8,
+      "avgHum": 72.7,
       "shelterCount": 63,
       "shelterCapacity": 26819,
       "hydrantCount": 447,
@@ -1507,7 +1507,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 109,
       "accidentNightRatio": 26.0,
-      "topCause": "84",
+      "topCause": "轉彎或變換車道未依規定",
       "disasterParkCount": 2,
       "disasterParkCapacity": 12530,
       "evacMapVillages": 17
@@ -1517,7 +1517,7 @@ export const ISLANDS = [
     "id": "waipu",
     "num": "28",
     "name": "外埔區",
-    "subtitle": "WAIPU DISTRICT · 韌性 58.3 分（B 級）",
+    "subtitle": "WAIPU DISTRICT · 韌性 58.2 分（B 級）",
     "district": "海線廊道",
     "category": "海線廊道",
     "q": 1,
@@ -1525,8 +1525,8 @@ export const ISLANDS = [
     "accentColor": "#4c9699",
     "deckColor": "#ddebe8",
     "landmarkStyle": "green_park",
-    "transit": "🛡️ 安全評級 B 級（58.3 分）｜💨 PM2.5 19.4 μg/m³｜🌙 夜間事故佔比 21.9%",
-    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 58.3 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 20 處公共 AED 與 344 支消防栓；防空避難設施可容納 4,057 人，即時感測均 PM2.5 約 19.4 μg/m³。",
+    "transit": "🛡️ 安全評級 B 級（58.2 分）｜💨 PM2.5 19.1 μg/m³｜🌙 夜間事故佔比 21.9%",
+    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 58.2 分（B 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 20 處公共 AED 與 344 支消防栓；防空避難設施可容納 4,057 人，即時感測均 PM2.5 約 19.1 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -1540,20 +1540,20 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 19.4 · 事故 64",
-        "desc": "消防栓水源 344 支；115年9月交通事故 64 件（傷 39、亡 0，夜間佔 21.9%），主因為「84」。"
+        "tag": "PM2.5 19.1 · 事故 64",
+        "desc": "消防栓水源 344 支；115年9月交通事故 64 件（傷 39、亡 0，夜間佔 21.9%），主因為「未注意車前狀態(行車疏失)」。"
       }
     ],
     "metrics": {
-      "safetyScore": 58.3,
+      "safetyScore": 58.2,
       "grade": "B",
       "aedCount": 20,
       "hospitalCount": 0,
       "heavyHospitalCount": 0,
       "airStations": 12,
-      "avgPm25": 19.4,
-      "avgTemp": 26.5,
-      "avgHum": 66.9,
+      "avgPm25": 19.1,
+      "avgTemp": 26.6,
+      "avgHum": 67.3,
       "shelterCount": 12,
       "shelterCapacity": 4057,
       "hydrantCount": 344,
@@ -1561,7 +1561,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 39,
       "accidentNightRatio": 21.9,
-      "topCause": "84",
+      "topCause": "未注意車前狀態(行車疏失)",
       "disasterParkCount": 0,
       "disasterParkCapacity": 0,
       "evacMapVillages": 11
@@ -1579,8 +1579,8 @@ export const ISLANDS = [
     "accentColor": "#2d92ad",
     "deckColor": "#d8e9ec",
     "landmarkStyle": "port_wind",
-    "transit": "🛡️ 安全評級 C 級（53.4 分）｜💨 PM2.5 17.4 μg/m³｜🌙 夜間事故佔比 10.0%",
-    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 53.4 分（C 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 16 處公共 AED 與 215 支消防栓；防空避難設施可容納 749 人，即時感測均 PM2.5 約 17.4 μg/m³。",
+    "transit": "🛡️ 安全評級 C 級（53.4 分）｜💨 PM2.5 17.0 μg/m³｜🌙 夜間事故佔比 10.0%",
+    "summary": "屬於「海線廊道」，綜合生活安全韌性指標 53.4 分（C 級）。區內無急救責任醫院，仰賴跨區轉診支援、建置 16 處公共 AED 與 215 支消防栓；防空避難設施可容納 749 人，即時感測均 PM2.5 約 17.0 μg/m³。",
     "items": [
       {
         "title": "醫療急救與 AED 防線",
@@ -1594,8 +1594,8 @@ export const ISLANDS = [
       },
       {
         "title": "消防水源・空品・交通風險",
-        "tag": "PM2.5 17.4 · 事故 30",
-        "desc": "消防栓水源 215 支；115年9月交通事故 30 件（傷 20、亡 0，夜間佔 10.0%），主因為「59」。"
+        "tag": "PM2.5 17.0 · 事故 30",
+        "desc": "消防栓水源 215 支；115年9月交通事故 30 件（傷 20、亡 0，夜間佔 10.0%），主因為「轉彎或變換車道未依規定」。"
       }
     ],
     "metrics": {
@@ -1605,9 +1605,9 @@ export const ISLANDS = [
       "hospitalCount": 0,
       "heavyHospitalCount": 0,
       "airStations": 13,
-      "avgPm25": 17.4,
-      "avgTemp": 21.6,
-      "avgHum": 53.4,
+      "avgPm25": 17.0,
+      "avgTemp": 22.7,
+      "avgHum": 94.8,
       "shelterCount": 2,
       "shelterCapacity": 749,
       "hydrantCount": 215,
@@ -1615,7 +1615,7 @@ export const ISLANDS = [
       "accidentDeaths": 0,
       "accidentInjuries": 20,
       "accidentNightRatio": 10.0,
-      "topCause": "59",
+      "topCause": "轉彎或變換車道未依規定",
       "disasterParkCount": 0,
       "disasterParkCapacity": 0,
       "evacMapVillages": 12

@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { DAY_PRESETS, HEX_R, HEX_SPACING, ISLANDS } from './data.js';
 
 export function createEnvironment(scene, renderer) {
@@ -8,110 +9,149 @@ export function createEnvironment(scene, renderer) {
   const animatedBoats = [];
   const animatedClouds = [];
   const animatedTurbines = [];
-  const foamRings = [];
+  const foamData = [];
+  const envGroup = new THREE.Group();
+  scene.add(envGroup);
 
+  const disposableGeos = [];
+  const disposableMats = [];
+  const trackGeo = (g) => {
+    disposableGeos.push(g);
+    return g;
+  };
+  const trackMat = (m) => {
+    disposableMats.push(m);
+    return m;
+  };
+
+  // Retain PMREM RenderTarget so dispose() can release GPU VRAM cleanly
   const pmrem = new THREE.PMREMGenerator(renderer);
   const roomEnv = new RoomEnvironment();
-  const envTex = pmrem.fromScene(roomEnv, 0.04).texture;
-  scene.environment = envTex;
+  const envRT = pmrem.fromScene(roomEnv, 0.04);
+  scene.environment = envRT.texture;
   roomEnv.dispose();
   pmrem.dispose();
 
+  const defaultPreset = DAY_PRESETS.day;
+
   const skyUniforms = {
-    uZenith: { value: new THREE.Color(DAY_PRESETS.day.zenith) },
-    uHorizon: { value: new THREE.Color(DAY_PRESETS.day.horizon) },
-    uGround: { value: new THREE.Color(DAY_PRESETS.day.ground) }
+    uZenith: { value: new THREE.Color(defaultPreset.zenith) },
+    uHorizon: { value: new THREE.Color(defaultPreset.horizon) },
+    uGround: { value: new THREE.Color(defaultPreset.ground) }
   };
 
-  const skyMat = new THREE.ShaderMaterial({
-    side: THREE.BackSide,
-    depthWrite: false,
-    uniforms: skyUniforms,
-    vertexShader: `
-      varying vec3 vWorldPos;
-      void main() {
-        vec4 worldPos = modelMatrix * vec4(position, 1.0);
-        vWorldPos = worldPos.xyz;
-        gl_Position = projectionMatrix * viewMatrix * worldPos;
-      }
-    `,
-    fragmentShader: `
-      uniform vec3 uZenith;
-      uniform vec3 uHorizon;
-      uniform vec3 uGround;
-      varying vec3 vWorldPos;
-      void main() {
-        float h = normalize(vWorldPos).y;
-        vec3 col = h >= 0.0
-          ? mix(uHorizon, uZenith, pow(clamp(h, 0.0, 1.0), 0.55))
-          : mix(uHorizon, uGround, clamp(-h * 3.0, 0.0, 1.0));
-        gl_FragColor = vec4(col, 1.0);
-      }
-    `
-  });
-  const skyDome = new THREE.Mesh(new THREE.SphereGeometry(180, 32, 20), skyMat);
-  scene.add(skyDome);
+  const skyMat = trackMat(
+    new THREE.ShaderMaterial({
+      side: THREE.BackSide,
+      depthWrite: false,
+      uniforms: skyUniforms,
+      vertexShader: `
+        varying vec3 vWorldPos;
+        void main() {
+          vec4 worldPos = modelMatrix * vec4(position, 1.0);
+          vWorldPos = worldPos.xyz;
+          gl_Position = projectionMatrix * viewMatrix * worldPos;
+        }
+      `,
+      fragmentShader: `
+        uniform vec3 uZenith;
+        uniform vec3 uHorizon;
+        uniform vec3 uGround;
+        varying vec3 vWorldPos;
+        void main() {
+          float h = normalize(vWorldPos).y;
+          vec3 col = h >= 0.0
+            ? mix(uHorizon, uZenith, pow(clamp(h, 0.0, 1.0), 0.55))
+            : mix(uHorizon, uGround, clamp(-h * 3.0, 0.0, 1.0));
+          gl_FragColor = vec4(col, 1.0);
+        }
+      `
+    })
+  );
+  const skyDome = new THREE.Mesh(trackGeo(new THREE.SphereGeometry(180, 32, 20)), skyMat);
+  envGroup.add(skyDome);
 
-  const waterMat = new THREE.MeshStandardMaterial({
-    color: new THREE.Color(DAY_PRESETS.day.waterColor),
-    roughness: 0.30,
-    metalness: 0.12,
-    envMapIntensity: 0.55
-  });
-  const water = new THREE.Mesh(new THREE.CircleGeometry(155, 64), waterMat);
+  const waterMat = trackMat(
+    new THREE.MeshStandardMaterial({
+      color: new THREE.Color(defaultPreset.waterColor),
+      roughness: 0.30,
+      metalness: 0.12,
+      envMapIntensity: 0.55
+    })
+  );
+  const water = new THREE.Mesh(trackGeo(new THREE.CircleGeometry(155, 64)), waterMat);
   water.rotation.x = -Math.PI / 2;
   water.position.y = -0.18;
   water.receiveShadow = true;
-  scene.add(water);
+  envGroup.add(water);
 
-  // Shoreline hex foam rings for all 29 district islands
-  const sharedFoamGeo = new THREE.RingGeometry(HEX_R * 1.04, HEX_R * 1.12, 6);
-  ISLANDS.forEach((isl, idx) => {
-    const x = HEX_SPACING * Math.sqrt(3) * (isl.q + isl.r / 2);
-    const z = HEX_SPACING * 1.5 * isl.r;
-    const foamMat = new THREE.MeshBasicMaterial({
+  // Shoreline hex foam rings batched into 1 InstancedMesh (29 draw calls + 29 materials -> 1)
+  const safeIslands = Array.isArray(ISLANDS) ? ISLANDS : [];
+  const sharedFoamGeo = trackGeo(new THREE.RingGeometry(HEX_R * 1.04, HEX_R * 1.12, 6));
+  const sharedFoamMat = trackMat(
+    new THREE.MeshBasicMaterial({
       color: 0xffffff,
       transparent: true,
-      opacity: 0.28,
+      opacity: 0.27,
       depthWrite: false
-    });
-    const foam = new THREE.Mesh(sharedFoamGeo, foamMat);
-    foam.rotation.x = -Math.PI / 2;
-    foam.rotation.z = Math.PI / 6;
-    foam.position.set(x, -0.165, z);
-    scene.add(foam);
-    foamRings.push({ mesh: foam, mat: foamMat, phase: idx * 0.55 });
-  });
+    })
+  );
+  const foamInstanced =
+    safeIslands.length > 0
+      ? new THREE.InstancedMesh(sharedFoamGeo, sharedFoamMat, safeIslands.length)
+      : null;
 
-  // Concentric radar/sea ripple rings around the archipelago
-  const ringMat = new THREE.MeshBasicMaterial({
-    color: 0xffffff,
-    transparent: true,
-    opacity: 0.14,
-    depthWrite: false
-  });
-  for (let i = 0; i < 6; i++) {
-    const r = 16 + i * 6.5;
-    const ring = new THREE.Mesh(new THREE.RingGeometry(r, r + 0.07, 72), ringMat);
-    ring.rotation.x = -Math.PI / 2;
-    ring.position.set(1.5, -0.168, -1.8);
-    scene.add(ring);
+  const _dummy = new THREE.Object3D();
+  if (foamInstanced) {
+    safeIslands.forEach((isl, idx) => {
+      const x = HEX_SPACING * Math.sqrt(3) * (isl.q + isl.r / 2);
+      const z = HEX_SPACING * 1.5 * isl.r;
+      foamData.push({ x, z, phase: idx * 0.55 });
+      _dummy.position.set(x, -0.165, z);
+      _dummy.rotation.set(-Math.PI / 2, 0, Math.PI / 6);
+      _dummy.scale.set(1, 1, 1);
+      _dummy.updateMatrix();
+      foamInstanced.setMatrixAt(idx, _dummy.matrix);
+    });
+    foamInstanced.instanceMatrix.needsUpdate = true;
+    envGroup.add(foamInstanced);
   }
 
-  const hemiLight = new THREE.HemisphereLight(
-    DAY_PRESETS.day.hemiSky,
-    DAY_PRESETS.day.hemiGround,
-    DAY_PRESETS.day.hemiIntensity
+  // Concentric radar/sea ripple rings merged into 1 single Mesh (6 draw calls -> 1)
+  const ringMat = trackMat(
+    new THREE.MeshBasicMaterial({
+      color: 0xffffff,
+      transparent: true,
+      opacity: 0.14,
+      depthWrite: false
+    })
   );
-  scene.add(hemiLight);
+  const seaRingParts = [];
+  for (let i = 0; i < 6; i++) {
+    const r = 16 + i * 6.5;
+    const g = new THREE.RingGeometry(r, r + 0.07, 72);
+    g.rotateX(-Math.PI / 2);
+    seaRingParts.push(g);
+  }
+  const mergedSeaRingsGeo = trackGeo(mergeGeometries(seaRingParts, false));
+  seaRingParts.forEach((g) => g.dispose());
+  const seaRingsMesh = new THREE.Mesh(mergedSeaRingsGeo, ringMat);
+  seaRingsMesh.position.set(1.5, -0.168, -1.8);
+  envGroup.add(seaRingsMesh);
 
-  const sunLight = new THREE.DirectionalLight(
-    DAY_PRESETS.day.sunColor,
-    DAY_PRESETS.day.sunIntensity
+  const hemiLight = new THREE.HemisphereLight(
+    defaultPreset.hemiSky,
+    defaultPreset.hemiGround,
+    defaultPreset.hemiIntensity
   );
-  sunLight.position.set(...DAY_PRESETS.day.sunPos);
+  envGroup.add(hemiLight);
+
+  const sunLight = new THREE.DirectionalLight(defaultPreset.sunColor, defaultPreset.sunIntensity);
+  sunLight.position.set(...defaultPreset.sunPos);
   sunLight.castShadow = true;
-  sunLight.shadow.mapSize.set(2048, 2048);
+  const isMobileViewport = typeof window !== 'undefined' && window.innerWidth <= 900;
+  const shadowSize = isMobileViewport ? 1024 : 2048;
+  sunLight.shadow.mapSize.set(shadowSize, shadowSize);
   sunLight.shadow.camera.near = 2;
   sunLight.shadow.camera.far = 125;
   const shadowExtent = 30;
@@ -120,72 +160,85 @@ export function createEnvironment(scene, renderer) {
   sunLight.shadow.camera.top = shadowExtent;
   sunLight.shadow.camera.bottom = -shadowExtent;
   sunLight.shadow.bias = -0.0005;
-  scene.add(sunLight);
+  envGroup.add(sunLight);
 
-  // Outer coastal islets with wind turbines & pine trees
+  // Outer coastal islets with shared geometries & merged 3-blade turbine rotors
   const isletPositions = [
     [-22.5, -14.0, 1.5],
     [24.0, 10.0, 1.45],
     [-16.0, 18.5, 1.35],
     [21.5, -18.5, 1.5]
   ];
-  const sandMat = new THREE.MeshStandardMaterial({ color: '#e6d8be', roughness: 0.88, flatShading: true });
-  const hillMat = new THREE.MeshStandardMaterial({ color: '#9ac684', roughness: 0.85, flatShading: true });
-  const whiteMat = new THREE.MeshStandardMaterial({ color: '#f9f6f0', roughness: 0.5, flatShading: true });
-  const trunkMat = new THREE.MeshStandardMaterial({ color: '#8a624a', roughness: 0.9 });
-  const leafMat = new THREE.MeshStandardMaterial({ color: '#6ea65e', roughness: 0.8, flatShading: true });
+  const sandMat = trackMat(new THREE.MeshStandardMaterial({ color: '#e6d8be', roughness: 0.88, flatShading: true }));
+  const hillMat = trackMat(new THREE.MeshStandardMaterial({ color: '#9ac684', roughness: 0.85, flatShading: true }));
+  const whiteMat = trackMat(new THREE.MeshStandardMaterial({ color: '#f9f6f0', roughness: 0.5, flatShading: true }));
+  const trunkMat = trackMat(new THREE.MeshStandardMaterial({ color: '#8a624a', roughness: 0.9 }));
+  const leafMat = trackMat(new THREE.MeshStandardMaterial({ color: '#6ea65e', roughness: 0.8, flatShading: true }));
+
+  const isletBaseGeo = trackGeo(new THREE.CylinderGeometry(1.1, 1.35, 0.35, 8));
+  const isletHillGeo = trackGeo(new THREE.CylinderGeometry(0.72, 0.96, 0.25, 8));
+  const isletMastGeo = trackGeo(new THREE.CylinderGeometry(0.03, 0.05, 1.35, 6));
+  const isletTrunkGeo = trackGeo(new THREE.CylinderGeometry(0.05, 0.07, 0.42, 5));
+  const isletCrownGeo = trackGeo(new THREE.ConeGeometry(0.34, 0.78, 6));
+
+  const rotorBladeParts = [];
+  const bladeRot = new THREE.Matrix4();
+  for (let b = 0; b < 3; b++) {
+    const blade = new THREE.BoxGeometry(0.06, 0.58, 0.02);
+    blade.translate(0, 0.28, 0);
+    bladeRot.makeRotationZ((b * Math.PI * 2) / 3);
+    blade.applyMatrix4(bladeRot);
+    rotorBladeParts.push(blade);
+  }
+  const isletRotorGeo = trackGeo(mergeGeometries(rotorBladeParts, false));
+  rotorBladeParts.forEach((g) => g.dispose());
 
   isletPositions.forEach(([x, z, scale], idx) => {
     const grp = new THREE.Group();
     grp.position.set(x, -0.12, z);
-    const base = new THREE.Mesh(new THREE.CylinderGeometry(scale * 1.1, scale * 1.35, 0.35, 8), sandMat);
+
+    const base = new THREE.Mesh(isletBaseGeo, sandMat);
+    base.scale.set(scale, 1, scale);
     base.castShadow = true;
     base.receiveShadow = true;
     grp.add(base);
 
-    const hill = new THREE.Mesh(new THREE.CylinderGeometry(scale * 0.72, scale * 0.96, 0.25, 8), hillMat);
+    const hill = new THREE.Mesh(isletHillGeo, hillMat);
+    hill.scale.set(scale, 1, scale);
     hill.position.y = 0.22;
     hill.castShadow = true;
     hill.receiveShadow = true;
     grp.add(hill);
 
     if (idx % 2 === 0) {
-      const mast = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.05, 1.35, 6), whiteMat);
+      const mast = new THREE.Mesh(isletMastGeo, whiteMat);
       mast.position.set(0, 0.95, 0);
       mast.castShadow = true;
       grp.add(mast);
 
-      const rotor = new THREE.Group();
+      const rotor = new THREE.Mesh(isletRotorGeo, whiteMat);
       rotor.position.set(0, 1.58, 0.05);
-      for (let b = 0; b < 3; b++) {
-        const blade = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.58, 0.02), whiteMat);
-        blade.position.y = 0.28;
-        const pivot = new THREE.Group();
-        pivot.rotation.z = (b * Math.PI * 2) / 3;
-        pivot.add(blade);
-        rotor.add(pivot);
-      }
       grp.add(rotor);
       animatedTurbines.push(rotor);
     } else {
-      const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.07, 0.42, 5), trunkMat);
+      const trunk = new THREE.Mesh(isletTrunkGeo, trunkMat);
       trunk.position.y = 0.5;
-      const crown = new THREE.Mesh(new THREE.ConeGeometry(0.34, 0.78, 6), leafMat);
+      const crown = new THREE.Mesh(isletCrownGeo, leafMat);
       crown.position.y = 0.96;
       crown.castShadow = true;
       grp.add(trunk, crown);
     }
 
-    scene.add(grp);
+    envGroup.add(grp);
   });
 
   // Outer patrol / coast-guard sailboats
-  const hullGeo = new THREE.BoxGeometry(0.30, 0.13, 0.66);
-  const mastGeo = new THREE.CylinderGeometry(0.015, 0.015, 0.65, 5);
-  const sailGeo = new THREE.ConeGeometry(0.24, 0.52, 3);
-  const hullMat = new THREE.MeshStandardMaterial({ color: '#d87a52', roughness: 0.7, flatShading: true });
-  const sailMat = new THREE.MeshStandardMaterial({ color: '#fffaf2', roughness: 0.5, side: THREE.DoubleSide });
-  const mastMat = new THREE.MeshStandardMaterial({ color: '#7a5946', roughness: 0.9 });
+  const hullGeo = trackGeo(new THREE.BoxGeometry(0.30, 0.13, 0.66));
+  const mastGeo = trackGeo(new THREE.CylinderGeometry(0.015, 0.015, 0.65, 5));
+  const sailGeo = trackGeo(new THREE.ConeGeometry(0.24, 0.52, 3));
+  const hullMat = trackMat(new THREE.MeshStandardMaterial({ color: '#d87a52', roughness: 0.7, flatShading: true }));
+  const sailMat = trackMat(new THREE.MeshStandardMaterial({ color: '#fffaf2', roughness: 0.5, side: THREE.DoubleSide }));
+  const mastMat = trackMat(new THREE.MeshStandardMaterial({ color: '#7a5946', roughness: 0.9 }));
 
   for (let i = 0; i < 4; i++) {
     const boat = new THREE.Group();
@@ -199,46 +252,52 @@ export function createEnvironment(scene, renderer) {
     const radius = 21.5 + i * 1.7;
     const phase = i * 1.65;
     boat.position.set(1.5 + Math.cos(phase) * radius, -0.1, -1.8 + Math.sin(phase) * radius);
-    scene.add(boat);
+    envGroup.add(boat);
     animatedBoats.push({ mesh: boat, radius, phase, speed: 0.028 + i * 0.006 });
   }
 
-  // Drifting low-poly clouds
-  const cloudPuffGeo = new THREE.IcosahedronGeometry(1, 1);
-  const cloudMat = new THREE.MeshStandardMaterial({
-    color: '#ffffff',
-    roughness: 0.95,
-    flatShading: true,
-    transparent: true,
-    opacity: 0.86
+  // Drifting low-poly clouds: merge 3 puffs -> 1 geometry, batch 10 clouds -> 1 InstancedMesh (30 draw calls -> 1)
+  const puffSpecs = [
+    [0, 0, 0, 0.92],
+    [0.72, -0.08, 0.1, 0.68],
+    [-0.66, -0.1, -0.1, 0.64]
+  ];
+  const puffParts = puffSpecs.map(([px, py, pz, r]) => {
+    const g = new THREE.IcosahedronGeometry(1, 1);
+    g.scale(r, r * 0.58, r);
+    g.translate(px, py, pz);
+    return g;
   });
-  for (let i = 0; i < 10; i++) {
-    const cloud = new THREE.Group();
-    const puffs = [
-      [0, 0, 0, 0.92],
-      [0.72, -0.08, 0.1, 0.68],
-      [-0.66, -0.1, -0.1, 0.64]
-    ];
-    puffs.forEach(([px, py, pz, r]) => {
-      const puff = new THREE.Mesh(cloudPuffGeo, cloudMat);
-      puff.position.set(px, py, pz);
-      puff.scale.set(r, r * 0.58, r);
-      cloud.add(puff);
-    });
-    const baseZ = -18 + i * 3.8;
-    const baseX = -28 + ((i * 7.5) % 52);
-    cloud.position.set(baseX, 9.5 + (i % 3) * 0.9, baseZ);
-    scene.add(cloud);
-    animatedClouds.push({ mesh: cloud, speed: 0.24 + (i % 3) * 0.08 });
+  const mergedCloudGeo = trackGeo(mergeGeometries(puffParts, false));
+  puffParts.forEach((g) => g.dispose());
+
+  const cloudMat = trackMat(
+    new THREE.MeshStandardMaterial({
+      color: '#ffffff',
+      roughness: 0.95,
+      flatShading: true,
+      transparent: true,
+      opacity: 0.86
+    })
+  );
+  const cloudCount = 10;
+  const cloudsInstanced = new THREE.InstancedMesh(mergedCloudGeo, cloudMat, cloudCount);
+  for (let i = 0; i < cloudCount; i++) {
+    const z = -18 + i * 3.8;
+    const x = -28 + ((i * 7.5) % 52);
+    const y = 9.5 + (i % 3) * 0.9;
+    animatedClouds.push({ x, y, z, speed: 0.24 + (i % 3) * 0.08 });
+    _dummy.position.set(x, y, z);
+    _dummy.rotation.set(0, 0, 0);
+    _dummy.scale.set(1, 1, 1);
+    _dummy.updateMatrix();
+    cloudsInstanced.setMatrixAt(i, _dummy.matrix);
   }
+  cloudsInstanced.instanceMatrix.needsUpdate = true;
+  envGroup.add(cloudsInstanced);
 
-  let currentKey = 'day';
-  let transitionProgress = 1;
-  let fromState = clonePreset(DAY_PRESETS.day);
-  let targetState = clonePreset(DAY_PRESETS.day);
-  let nightFactor = 0;
-
-  function clonePreset(p) {
+  // Pre-allocated state structs for zero-allocation day/night preset transitions
+  function createPresetState(p) {
     return {
       zenith: new THREE.Color(p.zenith),
       horizon: new THREE.Color(p.horizon),
@@ -254,6 +313,27 @@ export function createEnvironment(scene, renderer) {
     };
   }
 
+  function copyPresetInto(p, out) {
+    out.zenith.set(p.zenith);
+    out.horizon.set(p.horizon);
+    out.ground.set(p.ground);
+    out.sunPos.set(p.sunPos[0], p.sunPos[1], p.sunPos[2]);
+    out.sunColor.set(p.sunColor);
+    out.sunIntensity = p.sunIntensity;
+    out.hemiSky.set(p.hemiSky);
+    out.hemiGround.set(p.hemiGround);
+    out.hemiIntensity = p.hemiIntensity;
+    out.waterColor.set(p.waterColor);
+    out.nightFactor = p.nightFactor;
+  }
+
+  let currentKey = 'day';
+  let transitionProgress = 1;
+  let transitionFrameCount = 0;
+  const fromState = createPresetState(defaultPreset);
+  const targetState = createPresetState(defaultPreset);
+  let nightFactor = 0;
+
   function applyEmissives() {
     const glowFactor = THREE.MathUtils.smoothstep(nightFactor, 0.28, 0.95);
     for (const item of emissiveTargets) {
@@ -264,21 +344,22 @@ export function createEnvironment(scene, renderer) {
   function setTimePreset(key) {
     if (!DAY_PRESETS[key] || key === currentKey) return;
     currentKey = key;
-    fromState = {
-      zenith: skyUniforms.uZenith.value.clone(),
-      horizon: skyUniforms.uHorizon.value.clone(),
-      ground: skyUniforms.uGround.value.clone(),
-      sunPos: sunLight.position.clone(),
-      sunColor: sunLight.color.clone(),
-      sunIntensity: sunLight.intensity,
-      hemiSky: hemiLight.color.clone(),
-      hemiGround: hemiLight.groundColor.clone(),
-      hemiIntensity: hemiLight.intensity,
-      waterColor: waterMat.color.clone(),
-      nightFactor
-    };
-    targetState = clonePreset(DAY_PRESETS[key]);
+    // Copy current live state into pre-allocated fromState (zero heap allocations)
+    fromState.zenith.copy(skyUniforms.uZenith.value);
+    fromState.horizon.copy(skyUniforms.uHorizon.value);
+    fromState.ground.copy(skyUniforms.uGround.value);
+    fromState.sunPos.copy(sunLight.position);
+    fromState.sunColor.copy(sunLight.color);
+    fromState.sunIntensity = sunLight.intensity;
+    fromState.hemiSky.copy(hemiLight.color);
+    fromState.hemiGround.copy(hemiLight.groundColor);
+    fromState.hemiIntensity = hemiLight.intensity;
+    fromState.waterColor.copy(waterMat.color);
+    fromState.nightFactor = nightFactor;
+
+    copyPresetInto(DAY_PRESETS[key], targetState);
     transitionProgress = 0;
+    transitionFrameCount = 0;
   }
 
   function registerEmissive(material, maxIntensity = 1.6) {
@@ -290,32 +371,48 @@ export function createEnvironment(scene, renderer) {
   }
 
   function update(rawDt, simDt, simElapsed) {
-    for (const f of foamRings) {
-      const wave = Math.sin(simElapsed * 1.8 + f.phase);
-      const s = 1.0 + wave * 0.018;
-      f.mesh.scale.set(s, s, 1);
-      f.mat.opacity = 0.20 + (wave * 0.5 + 0.5) * 0.14;
-    }
+    if (simDt > 0) {
+      if (foamInstanced) {
+        for (let i = 0; i < foamData.length; i++) {
+          const f = foamData[i];
+          const s = 1.0 + Math.sin(simElapsed * 1.8 + f.phase) * 0.018;
+          _dummy.position.set(f.x, -0.165, f.z);
+          _dummy.rotation.set(-Math.PI / 2, 0, Math.PI / 6);
+          _dummy.scale.set(s, s, 1);
+          _dummy.updateMatrix();
+          foamInstanced.setMatrixAt(i, _dummy.matrix);
+        }
+        foamInstanced.instanceMatrix.needsUpdate = true;
+      }
 
-    for (const b of animatedBoats) {
-      const a = b.phase + simElapsed * b.speed;
-      const nx = 1.5 + Math.cos(a) * b.radius;
-      const nz = -1.8 + Math.sin(a) * b.radius;
-      b.mesh.position.set(nx, -0.1 + Math.sin(simElapsed * 2.1 + b.phase) * 0.025, nz);
-      b.mesh.rotation.y = -a;
-    }
+      for (const b of animatedBoats) {
+        const a = b.phase + simElapsed * b.speed;
+        const nx = 1.5 + Math.cos(a) * b.radius;
+        const nz = -1.8 + Math.sin(a) * b.radius;
+        b.mesh.position.set(nx, -0.1 + Math.sin(simElapsed * 2.1 + b.phase) * 0.025, nz);
+        b.mesh.rotation.y = -a;
+      }
 
-    for (const c of animatedClouds) {
-      c.mesh.position.x += c.speed * simDt;
-      if (c.mesh.position.x > 28) c.mesh.position.x = -28;
-    }
+      for (let i = 0; i < animatedClouds.length; i++) {
+        const c = animatedClouds[i];
+        c.x += c.speed * simDt;
+        if (c.x > 28) c.x = -28;
+        _dummy.position.set(c.x, c.y, c.z);
+        _dummy.rotation.set(0, 0, 0);
+        _dummy.scale.set(1, 1, 1);
+        _dummy.updateMatrix();
+        cloudsInstanced.setMatrixAt(i, _dummy.matrix);
+      }
+      cloudsInstanced.instanceMatrix.needsUpdate = true;
 
-    for (const rotor of animatedTurbines) {
-      rotor.rotation.z -= simDt * 1.45;
+      for (const rotor of animatedTurbines) {
+        rotor.rotation.z -= simDt * 1.45;
+      }
     }
 
     if (transitionProgress < 1) {
       transitionProgress = Math.min(1, transitionProgress + rawDt * 1.25);
+      transitionFrameCount++;
       const t = 1 - Math.pow(1 - transitionProgress, 3);
 
       skyUniforms.uZenith.value.copy(fromState.zenith).lerp(targetState.zenith, t);
@@ -333,14 +430,30 @@ export function createEnvironment(scene, renderer) {
       waterMat.color.copy(fromState.waterColor).lerp(targetState.waterColor, t);
       nightFactor = THREE.MathUtils.lerp(fromState.nightFactor, targetState.nightFactor, t);
 
-      renderer.shadowMap.needsUpdate = true;
+      // Throttle shadow map rebuilds during transition: every 4th frame + final completion frame
+      if (transitionProgress >= 1 || transitionFrameCount % 4 === 0) {
+        renderer.shadowMap.needsUpdate = true;
+      }
       applyEmissives();
     }
+  }
+
+  function dispose() {
+    scene.environment = null;
+    envRT.dispose();
+    scene.remove(envGroup);
+    for (const g of disposableGeos) g.dispose();
+    disposableGeos.length = 0;
+    for (const m of disposableMats) m.dispose();
+    disposableMats.length = 0;
+    emissiveTargets.length = 0;
+    registeredMatIds.clear();
   }
 
   return {
     update,
     setTimePreset,
-    registerEmissive
+    registerEmissive,
+    dispose
   };
 }

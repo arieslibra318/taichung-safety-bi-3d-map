@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:20:05.006557+00:00",
+  "generated_at": "2026-12-03T07:41:56.101642+00:00",
   "datasets": {
     "aed": {
       "name": "臺中市AED救助設置地點位置資訊",
@@ -38,8 +38,8 @@
     "aed": 1539,
     "hospitals": 23,
     "air_stations": 1165,
-    "shelters": 10346,
-    "shelter_capacity": 6456746,
+    "shelters": 10354,
+    "shelter_capacity": 6460652,
     "hydrants": 20763,
     "accidents": 12268,
     "disaster_parks": 40,
@@ -48,7 +48,7 @@
   "districts": [
     {
       "district": "中區",
-      "aed_count": 29,
+      "aed_count": 26,
       "aed_samples": [
         "日新戲院",
         "臺中市立圖書館中區分館",
@@ -64,28 +64,28 @@
         }
       ],
       "air_stations": 9,
-      "avg_pm25": 32.2,
-      "avg_temp": 26.7,
-      "avg_hum": 74.2,
-      "shelter_count": 390,
-      "shelter_capacity": 115677,
+      "avg_pm25": 30.0,
+      "avg_temp": 26.5,
+      "avg_hum": 55.8,
+      "shelter_count": 386,
+      "shelter_capacity": 106389,
       "shelter_samples": [
         "臺中市中區大誠里12鄰成功路315號",
         "臺中市中區大誠里15鄰臺灣大道一段502號",
         "臺中市中區大誠里15鄰臺灣大道一段516號"
       ],
-      "hydrant_count": 277,
+      "hydrant_count": 119,
       "accident_count": 133,
       "accident_deaths": 0,
       "accident_injuries": 91,
       "accident_night_count": 36,
       "accident_night_ratio": 27.1,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 0,
       "disaster_park_capacity": 0,
       "disaster_park_names": [],
       "evac_map_villages": 8,
-      "safety_score": 65.1,
+      "safety_score": 62.5,
       "grade": "B"
     },
     {
@@ -101,9 +101,9 @@
       "heavy_hospital_count": 0,
       "hospitals": [],
       "air_stations": 19,
-      "avg_pm25": 34.0,
+      "avg_pm25": 31.2,
       "avg_temp": 27.6,
-      "avg_hum": 83.5,
+      "avg_hum": 90.0,
       "shelter_count": 249,
       "shelter_capacity": 168134,
       "shelter_samples": [
@@ -117,7 +117,7 @@
       "accident_injuries": 336,
       "accident_night_count": 142,
       "accident_night_ratio": 28.2,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 2,
       "disaster_park_capacity": 25117,
       "disaster_park_names": [
@@ -125,7 +125,7 @@
         "東峰公園"
       ],
       "evac_map_villages": 17,
-      "safety_score": 65.1,
+      "safety_score": 65.7,
       "grade": "B"
     },
     {
@@ -146,11 +146,11 @@
         }
       ],
       "air_stations": 17,
-      "avg_pm25": 35.9,
+      "avg_pm25": 34.8,
       "avg_temp": 27.6,
-      "avg_hum": 83.0,
-      "shelter_count": 457,
-      "shelter_capacity": 302277,
+      "avg_hum": 55.3,
+      "shelter_count": 458,
+      "shelter_capacity": 306177,
       "shelter_samples": [
         "臺中市南區南和里工學路82巷16號",
         "臺中市南區福興里美村路二段247號",
@@ -162,7 +162,7 @@
       "accident_injuries": 327,
       "accident_night_count": 143,
       "accident_night_ratio": 28.8,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 2,
       "disaster_park_capacity": 29250,
       "disaster_park_names": [
@@ -175,7 +175,7 @@
     },
     {
       "district": "西區",
-      "aed_count": 76,
+      "aed_count": 79,
       "aed_samples": [
         "臺中市大墩文化中心",
         "臺中市中興地政事務所",
@@ -191,23 +191,23 @@
         }
       ],
       "air_stations": 13,
-      "avg_pm25": 31.5,
+      "avg_pm25": 31.1,
       "avg_temp": 26.1,
-      "avg_hum": 73.7,
-      "shelter_count": 1075,
-      "shelter_capacity": 446025,
+      "avg_hum": 64.6,
+      "shelter_count": 1094,
+      "shelter_capacity": 461128,
       "shelter_samples": [
         "臺中市西區三民里01鄰三民路一段194號",
         "臺中市西區三民里02鄰三民路一段178號",
         "臺中市西區三民里02鄰四維街38號"
       ],
-      "hydrant_count": 370,
+      "hydrant_count": 427,
       "accident_count": 628,
       "accident_deaths": 0,
       "accident_injuries": 345,
       "accident_night_count": 177,
       "accident_night_ratio": 28.2,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 2,
       "disaster_park_capacity": 10959,
       "disaster_park_names": [
@@ -215,7 +215,7 @@
         "東興公園"
       ],
       "evac_map_villages": 25,
-      "safety_score": 74.1,
+      "safety_score": 74.6,
       "grade": "A"
     },
     {
@@ -240,9 +240,9 @@
         }
       ],
       "air_stations": 24,
-      "avg_pm25": 26.2,
-      "avg_temp": 26.4,
-      "avg_hum": 87.4,
+      "avg_pm25": 25.8,
+      "avg_temp": 26.1,
+      "avg_hum": 48.5,
       "shelter_count": 834,
       "shelter_capacity": 599156,
       "shelter_samples": [
@@ -250,13 +250,13 @@
         "臺中市北區五常里學士路6號",
         "臺中市北區五常里學士路2號"
       ],
-      "hydrant_count": 526,
+      "hydrant_count": 627,
       "accident_count": 802,
       "accident_deaths": 0,
       "accident_injuries": 520,
       "accident_night_count": 232,
       "accident_night_ratio": 28.9,
-      "top_accident_cause": "84",
+      "top_accident_cause": "轉彎或變換車道未依規定",
       "disaster_park_count": 4,
       "disaster_park_capacity": 55930,
       "disaster_park_names": [
@@ -266,7 +266,7 @@
         "英國公園"
       ],
       "evac_map_villages": 36,
-      "safety_score": 81.3,
+      "safety_score": 81.7,
       "grade": "A"
     },
     {
@@ -287,9 +287,9 @@
         }
       ],
       "air_stations": 41,
-      "avg_pm25": 23.5,
+      "avg_pm25": 22.5,
       "avg_temp": 26.4,
-      "avg_hum": 83.1,
+      "avg_hum": 77.0,
       "shelter_count": 1034,
       "shelter_capacity": 712264,
       "shelter_samples": [
@@ -303,14 +303,14 @@
       "accident_injuries": 754,
       "accident_night_count": 357,
       "accident_night_ratio": 25.2,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 1,
       "disaster_park_capacity": 12864,
       "disaster_park_names": [
         "舊社公園"
       ],
       "evac_map_villages": 42,
-      "safety_score": 84.7,
+      "safety_score": 84.9,
       "grade": "S"
     },
     {
@@ -335,11 +335,11 @@
         }
       ],
       "air_stations": 158,
-      "avg_pm25": 27.6,
-      "avg_temp": 27.2,
-      "avg_hum": 72.8,
-      "shelter_count": 1620,
-      "shelter_capacity": 1360918,
+      "avg_pm25": 25.5,
+      "avg_temp": 27.3,
+      "avg_hum": 62.7,
+      "shelter_count": 1612,
+      "shelter_capacity": 1355109,
       "shelter_samples": [
         "臺中市西屯區協和里工業區38路117巷15號",
         "臺中市西屯區協和里工業區23路14號",
@@ -351,14 +351,14 @@
       "accident_injuries": 950,
       "accident_night_count": 403,
       "accident_night_ratio": 25.7,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 1,
       "disaster_park_capacity": 8872,
       "disaster_park_names": [
         "西大墩公園"
       ],
       "evac_map_villages": 39,
-      "safety_score": 90.2,
+      "safety_score": 90.7,
       "grade": "S"
     },
     {
@@ -379,9 +379,9 @@
         }
       ],
       "air_stations": 53,
-      "avg_pm25": 34.0,
-      "avg_temp": 26.6,
-      "avg_hum": 69.0,
+      "avg_pm25": 33.3,
+      "avg_temp": 27.1,
+      "avg_hum": 55.6,
       "shelter_count": 1013,
       "shelter_capacity": 799845,
       "shelter_samples": [
@@ -395,7 +395,7 @@
       "accident_injuries": 513,
       "accident_night_count": 253,
       "accident_night_ratio": 25.2,
-      "top_accident_cause": "59",
+      "top_accident_cause": "轉彎或變換車道未依規定",
       "disaster_park_count": 3,
       "disaster_park_capacity": 61036,
       "disaster_park_names": [
@@ -404,7 +404,7 @@
         "黎新公園"
       ],
       "evac_map_villages": 25,
-      "safety_score": 78.2,
+      "safety_score": 78.1,
       "grade": "A"
     },
     {
@@ -432,10 +432,10 @@
           "level": "一般級"
         }
       ],
-      "air_stations": 67,
-      "avg_pm25": 28.4,
-      "avg_temp": 27.2,
-      "avg_hum": 80.1,
+      "air_stations": 65,
+      "avg_pm25": 24.7,
+      "avg_temp": 27.1,
+      "avg_hum": 74.8,
       "shelter_count": 342,
       "shelter_capacity": 334985,
       "shelter_samples": [
@@ -449,7 +449,7 @@
       "accident_injuries": 470,
       "accident_night_count": 177,
       "accident_night_ratio": 26.7,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 2,
       "disaster_park_capacity": 27464,
       "disaster_park_names": [
@@ -457,7 +457,7 @@
         "馬卡龍公園"
       ],
       "evac_map_villages": 38,
-      "safety_score": 79.7,
+      "safety_score": 80.7,
       "grade": "A"
     },
     {
@@ -477,10 +477,10 @@
           "level": "中度級"
         }
       ],
-      "air_stations": 87,
-      "avg_pm25": 28.1,
-      "avg_temp": 27.2,
-      "avg_hum": 85.1,
+      "air_stations": 68,
+      "avg_pm25": 28.4,
+      "avg_temp": 26.3,
+      "avg_hum": 78.5,
       "shelter_count": 447,
       "shelter_capacity": 268287,
       "shelter_samples": [
@@ -494,14 +494,14 @@
       "accident_injuries": 473,
       "accident_night_count": 173,
       "accident_night_ratio": 22.8,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 1,
       "disaster_park_capacity": 19948,
       "disaster_park_names": [
         "大里運動公園"
       ],
       "evac_map_villages": 27,
-      "safety_score": 77.5,
+      "safety_score": 77.1,
       "grade": "A"
     },
     {
@@ -522,9 +522,9 @@
         }
       ],
       "air_stations": 34,
-      "avg_pm25": 22.0,
+      "avg_pm25": 21.7,
       "avg_temp": 27.1,
-      "avg_hum": 64.7,
+      "avg_hum": 74.6,
       "shelter_count": 89,
       "shelter_capacity": 68286,
       "shelter_samples": [
@@ -538,12 +538,12 @@
       "accident_injuries": 240,
       "accident_night_count": 82,
       "accident_night_ratio": 23.6,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 0,
       "disaster_park_capacity": 0,
       "disaster_park_names": [],
       "evac_map_villages": 20,
-      "safety_score": 72.4,
+      "safety_score": 72.3,
       "grade": "A"
     },
     {
@@ -564,9 +564,9 @@
         }
       ],
       "air_stations": 28,
-      "avg_pm25": 29.4,
+      "avg_pm25": 28.9,
       "avg_temp": 27.3,
-      "avg_hum": 76.0,
+      "avg_hum": 42.9,
       "shelter_count": 119,
       "shelter_capacity": 110231,
       "shelter_samples": [
@@ -580,7 +580,7 @@
       "accident_injuries": 193,
       "accident_night_count": 83,
       "accident_night_ratio": 21.6,
-      "top_accident_cause": "7",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 2,
       "disaster_park_capacity": 8086,
       "disaster_park_names": [
@@ -588,7 +588,7 @@
         "自治公園"
       ],
       "evac_map_villages": 16,
-      "safety_score": 72.0,
+      "safety_score": 71.9,
       "grade": "A"
     },
     {
@@ -609,9 +609,9 @@
         }
       ],
       "air_stations": 42,
-      "avg_pm25": 18.4,
-      "avg_temp": 27.2,
-      "avg_hum": 87.6,
+      "avg_pm25": 17.5,
+      "avg_temp": 27.3,
+      "avg_hum": 62.4,
       "shelter_count": 1035,
       "shelter_capacity": 190187,
       "shelter_samples": [
@@ -625,7 +625,7 @@
       "accident_injuries": 321,
       "accident_night_count": 126,
       "accident_night_ratio": 24.1,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 2,
       "disaster_park_capacity": 60900,
       "disaster_park_names": [
@@ -633,7 +633,7 @@
         "葫蘆墩公園"
       ],
       "evac_map_villages": 35,
-      "safety_score": 80.4,
+      "safety_score": 80.6,
       "grade": "A"
     },
     {
@@ -649,9 +649,9 @@
       "heavy_hospital_count": 0,
       "hospitals": [],
       "air_stations": 35,
-      "avg_pm25": 19.5,
-      "avg_temp": 26.1,
-      "avg_hum": 75.9,
+      "avg_pm25": 19.1,
+      "avg_temp": 26.2,
+      "avg_hum": 74.8,
       "shelter_count": 22,
       "shelter_capacity": 10805,
       "shelter_samples": [
@@ -665,7 +665,7 @@
       "accident_injuries": 90,
       "accident_night_count": 37,
       "accident_night_ratio": 23.7,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 0,
       "disaster_park_capacity": 0,
       "disaster_park_names": [],
@@ -686,9 +686,9 @@
       "heavy_hospital_count": 0,
       "hospitals": [],
       "air_stations": 10,
-      "avg_pm25": 16.1,
-      "avg_temp": 26.5,
-      "avg_hum": 58.9,
+      "avg_pm25": 16.2,
+      "avg_temp": 26.4,
+      "avg_hum": 88.8,
       "shelter_count": 2,
       "shelter_capacity": 1553,
       "shelter_samples": [
@@ -701,14 +701,14 @@
       "accident_injuries": 11,
       "accident_night_count": 7,
       "accident_night_ratio": 23.3,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 1,
       "disaster_park_capacity": 24750,
       "disaster_park_names": [
         "土牛休閒運動公園"
       ],
       "evac_map_villages": 10,
-      "safety_score": 57.8,
+      "safety_score": 57.7,
       "grade": "C"
     },
     {
@@ -729,9 +729,9 @@
         }
       ],
       "air_stations": 25,
-      "avg_pm25": 13.3,
-      "avg_temp": 26.3,
-      "avg_hum": 80.7,
+      "avg_pm25": 13.0,
+      "avg_temp": 26.6,
+      "avg_hum": 91.0,
       "shelter_count": 34,
       "shelter_capacity": 20032,
       "shelter_samples": [
@@ -745,7 +745,7 @@
       "accident_injuries": 49,
       "accident_night_count": 14,
       "accident_night_ratio": 16.9,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 2,
       "disaster_park_capacity": 36432,
       "disaster_park_names": [
@@ -753,7 +753,7 @@
         "大甲溪河濱公園"
       ],
       "evac_map_villages": 25,
-      "safety_score": 71.9,
+      "safety_score": 72.0,
       "grade": "A"
     },
     {
@@ -769,9 +769,9 @@
       "heavy_hospital_count": 0,
       "hospitals": [],
       "air_stations": 7,
-      "avg_pm25": 12.2,
+      "avg_pm25": 12.1,
       "avg_temp": 25.8,
-      "avg_hum": 82.8,
+      "avg_hum": 94.8,
       "shelter_count": 9,
       "shelter_capacity": 1011,
       "shelter_samples": [
@@ -785,7 +785,7 @@
       "accident_injuries": 9,
       "accident_night_count": 2,
       "accident_night_ratio": 9.5,
-      "top_accident_cause": "59",
+      "top_accident_cause": "轉彎或變換車道未依規定",
       "disaster_park_count": 0,
       "disaster_park_capacity": 0,
       "disaster_park_names": [],
@@ -807,8 +807,8 @@
       "hospitals": [],
       "air_stations": 15,
       "avg_pm25": 12.6,
-      "avg_temp": 26.7,
-      "avg_hum": 77.3,
+      "avg_temp": 26.6,
+      "avg_hum": 53.2,
       "shelter_count": 10,
       "shelter_capacity": 2880,
       "shelter_samples": [
@@ -822,7 +822,7 @@
       "accident_injuries": 23,
       "accident_night_count": 8,
       "accident_night_ratio": 18.2,
-      "top_accident_cause": "84",
+      "top_accident_cause": "未依規定讓車",
       "disaster_park_count": 1,
       "disaster_park_capacity": 14643,
       "disaster_park_names": [
@@ -850,9 +850,9 @@
         }
       ],
       "air_stations": 52,
-      "avg_pm25": 20.7,
-      "avg_temp": 26.8,
-      "avg_hum": 75.2,
+      "avg_pm25": 20.5,
+      "avg_temp": 26.7,
+      "avg_hum": 79.5,
       "shelter_count": 181,
       "shelter_capacity": 152298,
       "shelter_samples": [
@@ -866,7 +866,7 @@
       "accident_injuries": 242,
       "accident_night_count": 84,
       "accident_night_ratio": 22.9,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 2,
       "disaster_park_capacity": 11418,
       "disaster_park_names": [
@@ -874,7 +874,7 @@
         "潭子區運動公園"
       ],
       "evac_map_villages": 16,
-      "safety_score": 77.7,
+      "safety_score": 77.6,
       "grade": "A"
     },
     {
@@ -895,9 +895,9 @@
         }
       ],
       "air_stations": 26,
-      "avg_pm25": 23.7,
-      "avg_temp": 26.2,
-      "avg_hum": 62.0,
+      "avg_pm25": 22.7,
+      "avg_temp": 27.0,
+      "avg_hum": 35.1,
       "shelter_count": 128,
       "shelter_capacity": 110264,
       "shelter_samples": [
@@ -911,14 +911,14 @@
       "accident_injuries": 232,
       "accident_night_count": 93,
       "accident_night_ratio": 25.1,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 1,
       "disaster_park_capacity": 5835,
       "disaster_park_names": [
         "三和公園"
       ],
       "evac_map_villages": 15,
-      "safety_score": 73.2,
+      "safety_score": 73.4,
       "grade": "A"
     },
     {
@@ -934,9 +934,9 @@
       "heavy_hospital_count": 0,
       "hospitals": [],
       "air_stations": 57,
-      "avg_pm25": 22.2,
-      "avg_temp": 26.5,
-      "avg_hum": 66.2,
+      "avg_pm25": 22.0,
+      "avg_temp": 26.9,
+      "avg_hum": 69.2,
       "shelter_count": 55,
       "shelter_capacity": 31462,
       "shelter_samples": [
@@ -950,14 +950,14 @@
       "accident_injuries": 144,
       "accident_night_count": 50,
       "accident_night_ratio": 21.6,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 1,
       "disaster_park_capacity": 5856,
       "disaster_park_names": [
         "豐洲公園"
       ],
       "evac_map_villages": 16,
-      "safety_score": 64.6,
+      "safety_score": 64.5,
       "grade": "B"
     },
     {
@@ -973,9 +973,9 @@
       "heavy_hospital_count": 0,
       "hospitals": [],
       "air_stations": 29,
-      "avg_pm25": 26.7,
-      "avg_temp": 25.9,
-      "avg_hum": 67.8,
+      "avg_pm25": 24.0,
+      "avg_temp": 26.8,
+      "avg_hum": 72.7,
       "shelter_count": 63,
       "shelter_capacity": 26819,
       "shelter_samples": [
@@ -989,7 +989,7 @@
       "accident_injuries": 109,
       "accident_night_count": 40,
       "accident_night_ratio": 26.0,
-      "top_accident_cause": "84",
+      "top_accident_cause": "轉彎或變換車道未依規定",
       "disaster_park_count": 2,
       "disaster_park_capacity": 12530,
       "disaster_park_names": [
@@ -997,7 +997,7 @@
         "王田社區運動公園"
       ],
       "evac_map_villages": 17,
-      "safety_score": 65.3,
+      "safety_score": 66.0,
       "grade": "B"
     },
     {
@@ -1017,10 +1017,10 @@
           "level": "重度級"
         }
       ],
-      "air_stations": 35,
-      "avg_pm25": 23.0,
-      "avg_temp": 26.2,
-      "avg_hum": 62.9,
+      "air_stations": 56,
+      "avg_pm25": 22.1,
+      "avg_temp": 29.0,
+      "avg_hum": 75.4,
       "shelter_count": 304,
       "shelter_capacity": 147827,
       "shelter_samples": [
@@ -1034,7 +1034,7 @@
       "accident_injuries": 253,
       "accident_night_count": 127,
       "accident_night_ratio": 28.5,
-      "top_accident_cause": "7",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 3,
       "disaster_park_capacity": 23426,
       "disaster_park_names": [
@@ -1043,7 +1043,7 @@
         "六福公園"
       ],
       "evac_map_villages": 21,
-      "safety_score": 77.3,
+      "safety_score": 77.4,
       "grade": "A"
     },
     {
@@ -1058,10 +1058,10 @@
       "hospital_count": 0,
       "heavy_hospital_count": 0,
       "hospitals": [],
-      "air_stations": 54,
-      "avg_pm25": 21.5,
-      "avg_temp": 25.7,
-      "avg_hum": 61.8,
+      "air_stations": 52,
+      "avg_pm25": 20.6,
+      "avg_temp": 27.0,
+      "avg_hum": 60.1,
       "shelter_count": 97,
       "shelter_capacity": 46474,
       "shelter_samples": [
@@ -1075,14 +1075,14 @@
       "accident_injuries": 172,
       "accident_night_count": 64,
       "accident_night_ratio": 23.6,
-      "top_accident_cause": "84",
+      "top_accident_cause": "左轉彎未依規定",
       "disaster_park_count": 1,
       "disaster_park_capacity": 5334,
       "disaster_park_names": [
         "拍瀑拉水里社公園"
       ],
       "evac_map_villages": 16,
-      "safety_score": 67.1,
+      "safety_score": 67.2,
       "grade": "B"
     },
     {
@@ -1102,10 +1102,10 @@
           "level": "重度級"
         }
       ],
-      "air_stations": 106,
-      "avg_pm25": 20.5,
-      "avg_temp": 24.8,
-      "avg_hum": 66.6,
+      "air_stations": 107,
+      "avg_pm25": 20.1,
+      "avg_temp": 27.0,
+      "avg_hum": 72.9,
       "shelter_count": 330,
       "shelter_capacity": 103694,
       "shelter_samples": [
@@ -1119,7 +1119,7 @@
       "accident_injuries": 154,
       "accident_night_count": 49,
       "accident_night_ratio": 19.9,
-      "top_accident_cause": "7",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 2,
       "disaster_park_capacity": 11878,
       "disaster_park_names": [
@@ -1142,10 +1142,10 @@
       "hospital_count": 0,
       "heavy_hospital_count": 0,
       "hospitals": [],
-      "air_stations": 36,
-      "avg_pm25": 21.7,
-      "avg_temp": 25.2,
-      "avg_hum": 77.0,
+      "air_stations": 37,
+      "avg_pm25": 21.1,
+      "avg_temp": 26.8,
+      "avg_hum": 80.9,
       "shelter_count": 169,
       "shelter_capacity": 177083,
       "shelter_samples": [
@@ -1159,7 +1159,7 @@
       "accident_injuries": 179,
       "accident_night_count": 64,
       "accident_night_ratio": 23.1,
-      "top_accident_cause": "84",
+      "top_accident_cause": "左轉彎未依規定",
       "disaster_park_count": 0,
       "disaster_park_capacity": 0,
       "disaster_park_names": [],
@@ -1189,9 +1189,9 @@
         }
       ],
       "air_stations": 61,
-      "avg_pm25": 25.5,
-      "avg_temp": 24.9,
-      "avg_hum": 60.0,
+      "avg_pm25": 22.6,
+      "avg_temp": 26.8,
+      "avg_hum": 52.8,
       "shelter_count": 224,
       "shelter_capacity": 143466,
       "shelter_samples": [
@@ -1205,7 +1205,7 @@
       "accident_injuries": 130,
       "accident_night_count": 57,
       "accident_night_ratio": 22.6,
-      "top_accident_cause": "84",
+      "top_accident_cause": "變換車道或方向不當",
       "disaster_park_count": 2,
       "disaster_park_capacity": 8644,
       "disaster_park_names": [
@@ -1213,7 +1213,7 @@
         "日本南公園"
       ],
       "evac_map_villages": 29,
-      "safety_score": 77.1,
+      "safety_score": 77.9,
       "grade": "A"
     },
     {
@@ -1229,9 +1229,9 @@
       "heavy_hospital_count": 0,
       "hospitals": [],
       "air_stations": 12,
-      "avg_pm25": 19.4,
-      "avg_temp": 26.5,
-      "avg_hum": 66.9,
+      "avg_pm25": 19.1,
+      "avg_temp": 26.6,
+      "avg_hum": 67.3,
       "shelter_count": 12,
       "shelter_capacity": 4057,
       "shelter_samples": [
@@ -1245,12 +1245,12 @@
       "accident_injuries": 39,
       "accident_night_count": 14,
       "accident_night_ratio": 21.9,
-      "top_accident_cause": "84",
+      "top_accident_cause": "未注意車前狀態(行車疏失)",
       "disaster_park_count": 0,
       "disaster_park_capacity": 0,
       "disaster_park_names": [],
       "evac_map_villages": 11,
-      "safety_score": 58.3,
+      "safety_score": 58.2,
       "grade": "B"
     },
     {
@@ -1266,9 +1266,9 @@
       "heavy_hospital_count": 0,
       "hospitals": [],
       "air_stations": 13,
-      "avg_pm25": 17.4,
-      "avg_temp": 21.6,
-      "avg_hum": 53.4,
+      "avg_pm25": 17.0,
+      "avg_temp": 22.7,
+      "avg_hum": 94.8,
       "shelter_count": 2,
       "shelter_capacity": 749,
       "shelter_samples": [
@@ -1281,7 +1281,7 @@
       "accident_injuries": 20,
       "accident_night_count": 3,
       "accident_night_ratio": 10.0,
-      "top_accident_cause": "59",
+      "top_accident_cause": "轉彎或變換車道未依規定",
       "disaster_park_count": 0,
       "disaster_park_capacity": 0,
       "disaster_park_names": [],
